@@ -130,39 +130,9 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
       <td>Multi-tenant SaaS platform for field service management, inventory, CRM, and worker dispatch with strict tenant data isolation.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/OpenRole" target="_blank" rel="noopener noreferrer"><b>OpenRole</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>Not specified</td>
-      <td>Built a fully automated, free job discovery system that aggregates daily job listings, filters them by skills, prevents duplicates, and prepares role-specific application drafts</td>
-    </tr>
-    <tr>
       <td><a href="https://github.com/alokinfo30/job-resume-matcher" target="_blank" rel="noopener noreferrer"><b>job-resume-matcher</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/Backpack_design_system" target="_blank" rel="noopener noreferrer"><b>Backpack_design_system</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>Not specified</td>
-      <td>to utilize the Backpack library for web application development.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/ETL-Extract-Transform-Load-" target="_blank" rel="noopener noreferrer"><b>ETL-Extract-Transform-Load-</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>Not specified</td>
-      <td>To synchronize data from multiple CSV files into an SQLite database, to extract and manipulate data from multiple spreadsheets in Python</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/Normalized_Relational_Database_Schema" target="_blank" rel="noopener noreferrer"><b>Normalized_Relational_Database_Schema</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>Not specified</td>
-      <td>To represent different entities and their relationships in an Entity Relationship Diagram (ERD)</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/UML_class_diagram_design" target="_blank" rel="noopener noreferrer"><b>UML_class_diagram_design</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>Not specified</td>
-      <td>for a dynamically reconfigurable data processor</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/Software-Development-Proposal" target="_blank" rel="noopener noreferrer"><b>Software-Development-Proposal</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>Not specified</td>
-      <td>For Daikibo’s Telemetry Live Dashboard</td>
     </tr>
     <tr>
       <td><a href="https://github.com/alokinfo30/Ludo-Infinity" target="_blank" rel="noopener noreferrer"><b>Ludo-Infinity</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
@@ -424,15 +394,10 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
       <td>TypeScript</td>
       <td>An advanced, quantum-themed AI research interface with high-fidelity interactions and generative intelligence.</td>
     </tr>
-    <tr>
-      <td><b>workingtask</b><br/><sub>Source link hidden · Private · Enterprise list</sub></td>
-      <td>Not specified</td>
-      <td>all task noted here</td>
-    </tr>
   </tbody>
 </table>
 
-<p><sub>Updated hourly from the curated Enterprise list. Private repository source links are hidden; public repositories without a demo URL link to GitHub.</sub></p>
+<p><sub>Updated every 5 minutes from the curated Enterprise list. Private repository source links are hidden; public repositories without a demo URL link to GitHub.</sub></p>
 <!-- END: dynamic-project-demos -->
 
 

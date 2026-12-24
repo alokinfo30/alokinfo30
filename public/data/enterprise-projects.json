@@ -8,7 +8,8 @@
     "demoUrl": "https://omnib2bslot.netlify.app",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-11-05T00:35:42Z"
+    "updatedAt": "2026-11-05T00:35:42Z",
+    "topics": []
   },
   {
     "id": 1015599506,
@@ -19,7 +20,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/pgmates",
     "visibility": "public",
-    "updatedAt": "2026-10-07T10:48:49Z"
+    "updatedAt": "2026-10-07T10:48:49Z",
+    "topics": []
   },
   {
     "id": 1280842393,
@@ -30,7 +32,8 @@
     "demoUrl": "https://jobaibot.netlify.app",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-16T02:55:43Z"
+    "updatedAt": "2026-10-16T02:55:43Z",
+    "topics": []
   },
   {
     "id": 1280327415,
@@ -41,7 +44,8 @@
     "demoUrl": "https://blogai-u00g.onrender.com",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-08T05:24:09Z"
+    "updatedAt": "2026-10-08T05:24:09Z",
+    "topics": []
   },
   {
     "id": 1288555416,
@@ -52,7 +56,8 @@
     "demoUrl": "https://project-brain-aloo.onrender.com",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-08T05:25:42Z"
+    "updatedAt": "2026-10-08T05:25:42Z",
+    "topics": []
   },
   {
     "id": 1289154514,
@@ -63,7 +68,8 @@
     "demoUrl": "https://intellecta-861u.onrender.com/",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-08T05:26:30Z"
+    "updatedAt": "2026-10-08T05:26:30Z",
+    "topics": []
   },
   {
     "id": 1291966001,
@@ -74,7 +80,8 @@
     "demoUrl": null,
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-08T05:27:06Z"
+    "updatedAt": "2026-10-08T05:27:06Z",
+    "topics": []
   },
   {
     "id": 1303871635,
@@ -85,7 +92,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/Vidhi-ai",
     "visibility": "public",
-    "updatedAt": "2026-10-07T10:46:42Z"
+    "updatedAt": "2026-10-07T10:46:42Z",
+    "topics": []
   },
   {
     "id": 1291301571,
@@ -96,7 +104,8 @@
     "demoUrl": null,
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-08T05:28:03Z"
+    "updatedAt": "2026-10-08T05:28:03Z",
+    "topics": []
   },
   {
     "id": 1283798830,
@@ -107,7 +116,8 @@
     "demoUrl": "https://multiplexathome.netlify.app/",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-08T05:28:36Z"
+    "updatedAt": "2026-10-08T05:28:36Z",
+    "topics": []
   },
   {
     "id": 1338802755,
@@ -118,7 +128,8 @@
     "demoUrl": "https://vaidiksutram.netlify.app/",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-11-10T22:11:11Z"
+    "updatedAt": "2026-11-10T22:11:11Z",
+    "topics": []
   },
   {
     "id": 1354653262,
@@ -129,7 +140,8 @@
     "demoUrl": "https://daysyncbot.netlify.app",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-08T05:30:02Z"
+    "updatedAt": "2026-10-08T05:30:02Z",
+    "topics": []
   },
   {
     "id": 1338394890,
@@ -140,7 +152,8 @@
     "demoUrl": "https://omniserve.ai.studio/",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-12-24T08:46:16Z"
+    "updatedAt": "2026-12-24T08:46:16Z",
+    "topics": []
   },
   {
     "id": 1337385824,
@@ -151,7 +164,8 @@
     "demoUrl": "https://examcoach.netlify.app/",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-12-23T19:03:51Z"
+    "updatedAt": "2026-12-23T19:03:51Z",
+    "topics": []
   },
   {
     "id": 1330551298,
@@ -162,7 +176,29 @@
     "demoUrl": "https://gamebotai.netlify.app/",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-12-24T05:22:44Z"
+    "updatedAt": "2026-12-24T05:22:44Z",
+    "topics": [
+      "board-games",
+      "board-games-online",
+      "card-games",
+      "card-games-online",
+      "carrom",
+      "carrom-game",
+      "chess",
+      "chess-game",
+      "ludo",
+      "ludo-game",
+      "multiplayer",
+      "multiplayer-game",
+      "multiplayer-online-game",
+      "poker",
+      "poker-game",
+      "rummy",
+      "rummy-game",
+      "rummy-game-online",
+      "rummy-online",
+      "rummy-online-free"
+    ]
   },
   {
     "id": 1347564113,
@@ -173,7 +209,8 @@
     "demoUrl": "https://1clickjob.netlify.app/",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-08T04:38:47Z"
+    "updatedAt": "2026-10-08T04:38:47Z",
+    "topics": []
   },
   {
     "id": 1319193411,
@@ -184,7 +221,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/cricket-ai",
     "visibility": "public",
-    "updatedAt": "2026-10-07T10:46:05Z"
+    "updatedAt": "2026-10-07T10:46:05Z",
+    "topics": []
   },
   {
     "id": 1169575370,
@@ -195,7 +233,8 @@
     "demoUrl": "https://compops.onrender.com/",
     "url": "https://github.com/alokinfo30/compops",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:06:38Z"
+    "updatedAt": "2026-12-24T07:06:38Z",
+    "topics": []
   },
   {
     "id": 1172458023,
@@ -206,7 +245,8 @@
     "demoUrl": null,
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-08T05:34:17Z"
+    "updatedAt": "2026-10-08T05:34:17Z",
+    "topics": []
   },
   {
     "id": 1172100421,
@@ -217,7 +257,8 @@
     "demoUrl": "https://kavachbot.netlify.app",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-08T05:34:44Z"
+    "updatedAt": "2026-10-08T05:34:44Z",
+    "topics": []
   },
   {
     "id": 1291807776,
@@ -228,7 +269,8 @@
     "demoUrl": "https://election-assistant-h897.onrender.com/",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-08T05:35:54Z"
+    "updatedAt": "2026-10-08T05:35:54Z",
+    "topics": []
   },
   {
     "id": 1215295816,
@@ -239,7 +281,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/battle-blocks-arena",
     "visibility": "public",
-    "updatedAt": "2026-10-07T10:41:40Z"
+    "updatedAt": "2026-10-07T10:41:40Z",
+    "topics": []
   },
   {
     "id": 1254874864,
@@ -250,7 +293,8 @@
     "demoUrl": "https://staskma.streamlit.app/",
     "url": "https://github.com/alokinfo30/smart-task-manager",
     "visibility": "public",
-    "updatedAt": "2026-10-07T10:40:48Z"
+    "updatedAt": "2026-10-07T10:40:48Z",
+    "topics": []
   },
   {
     "id": 1078688824,
@@ -261,7 +305,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/medicines",
     "visibility": "public",
-    "updatedAt": "2026-10-07T10:39:14Z"
+    "updatedAt": "2026-10-07T10:39:14Z",
+    "topics": []
   },
   {
     "id": 665423685,
@@ -272,7 +317,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/shortanyurl",
     "visibility": "public",
-    "updatedAt": "2026-10-07T10:38:59Z"
+    "updatedAt": "2026-10-07T10:38:59Z",
+    "topics": []
   },
   {
     "id": 601590333,
@@ -283,7 +329,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/calculator",
     "visibility": "public",
-    "updatedAt": "2026-10-07T10:38:41Z"
+    "updatedAt": "2026-10-07T10:38:41Z",
+    "topics": []
   },
   {
     "id": 258685835,
@@ -291,10 +338,11 @@
     "description": "Free Future Weather forecast upto 5 days and Past weather info for last 7 days. Using Chart.js for displaying graphs.",
     "language": "TypeScript",
     "stars": 1,
-    "demoUrl": null,
+    "demoUrl": "",
     "url": "https://github.com/alokinfo30/WeatherForecast",
     "visibility": "public",
-    "updatedAt": "2026-10-07T10:37:42Z"
+    "updatedAt": "2026-10-07T10:37:42Z",
+    "topics": []
   },
   {
     "id": 1091594467,
@@ -305,7 +353,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/institute-voice",
     "visibility": "public",
-    "updatedAt": "2026-10-07T10:36:58Z"
+    "updatedAt": "2026-10-07T10:36:58Z",
+    "topics": []
   },
   {
     "id": 1298386421,
@@ -316,7 +365,8 @@
     "demoUrl": "https://alok-srivastava.netlify.app/",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-07T10:34:43Z"
+    "updatedAt": "2026-10-07T10:34:43Z",
+    "topics": []
   },
   {
     "id": 1165715790,
@@ -327,7 +377,8 @@
     "demoUrl": "https://vikram-software.onrender.com/",
     "url": "https://github.com/alokinfo30/vikram-software-solutions",
     "visibility": "public",
-    "updatedAt": "2026-10-07T10:32:02Z"
+    "updatedAt": "2026-10-07T10:32:02Z",
+    "topics": []
   },
   {
     "id": 1404700770,
@@ -338,7 +389,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/Quantum-AI",
     "visibility": "public",
-    "updatedAt": "2026-10-07T10:30:05Z"
+    "updatedAt": "2026-10-07T10:30:05Z",
+    "topics": []
   },
   {
     "id": 1404750394,
@@ -349,7 +401,8 @@
     "demoUrl": "https://goguardai.netlify.app",
     "url": "https://github.com/alokinfo30/RiskGuard-AI",
     "visibility": "public",
-    "updatedAt": "2026-10-12T22:01:39Z"
+    "updatedAt": "2026-10-12T22:01:39Z",
+    "topics": []
   },
   {
     "id": 1401902365,
@@ -360,18 +413,8 @@
     "demoUrl": "https://bharatbhoj.netlify.app",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-10-28T16:24:39Z"
-  },
-  {
-    "id": 1354868274,
-    "nameWithOwner": "alokinfo30/workingtask",
-    "description": "all task noted here",
-    "language": null,
-    "stars": 1,
-    "demoUrl": null,
-    "url": null,
-    "visibility": "private",
-    "updatedAt": "2026-09-28T12:05:35Z"
+    "updatedAt": "2026-10-28T16:24:39Z",
+    "topics": []
   },
   {
     "id": 1496205306,
@@ -382,7 +425,8 @@
     "demoUrl": "https://christmas-wishes-card.netlify.app",
     "url": "https://github.com/alokinfo30/Noel-Atelier-Interactive-Christmas-Greeting-Cards",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:45:43Z"
+    "updatedAt": "2026-12-24T07:45:43Z",
+    "topics": []
   },
   {
     "id": 1490447802,
@@ -393,7 +437,8 @@
     "demoUrl": null,
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-12-24T08:54:21Z"
+    "updatedAt": "2026-12-24T08:54:21Z",
+    "topics": []
   },
   {
     "id": 1481050472,
@@ -404,7 +449,8 @@
     "demoUrl": "https://coding-task-factory.onrender.com/",
     "url": "https://github.com/alokinfo30/coding-task-factory",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:46:01Z"
+    "updatedAt": "2026-12-24T07:46:01Z",
+    "topics": []
   },
   {
     "id": 1096585912,
@@ -415,7 +461,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/ShelfSync",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:46:08Z"
+    "updatedAt": "2026-12-24T07:46:08Z",
+    "topics": []
   },
   {
     "id": 1219721667,
@@ -426,7 +473,8 @@
     "demoUrl": "https://ytg3q7.csb.app/#/",
     "url": "https://github.com/alokinfo30/cinema-finder",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:46:16Z"
+    "updatedAt": "2026-12-24T07:46:16Z",
+    "topics": []
   },
   {
     "id": 1471146564,
@@ -437,7 +485,8 @@
     "demoUrl": "https://air-quality-assistant.netlify.app/",
     "url": "https://github.com/alokinfo30/Air-Quality-Assistant",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:46:21Z"
+    "updatedAt": "2026-12-24T07:46:21Z",
+    "topics": []
   },
   {
     "id": 1461815192,
@@ -448,7 +497,8 @@
     "demoUrl": "https://bolkhata-live.onrender.com/",
     "url": "https://github.com/alokinfo30/BolKhata-Live",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:46:27Z"
+    "updatedAt": "2026-12-24T07:46:27Z",
+    "topics": []
   },
   {
     "id": 1437614168,
@@ -459,7 +509,8 @@
     "demoUrl": "https://planguardai.netlify.app",
     "url": "https://github.com/alokinfo30/PlanGuard-AI---Secure-Event-Engineering-Platform",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:46:52Z"
+    "updatedAt": "2026-12-24T07:46:52Z",
+    "topics": []
   },
   {
     "id": 1428822927,
@@ -470,7 +521,8 @@
     "demoUrl": "https://axiomops.netlify.app",
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-12-24T07:47:26Z"
+    "updatedAt": "2026-12-24T07:47:26Z",
+    "topics": []
   },
   {
     "id": 1428902169,
@@ -481,7 +533,8 @@
     "demoUrl": null,
     "url": null,
     "visibility": "private",
-    "updatedAt": "2026-12-24T07:47:34Z"
+    "updatedAt": "2026-12-24T07:47:34Z",
+    "topics": []
   },
   {
     "id": 1354008662,
@@ -492,7 +545,8 @@
     "demoUrl": "https://coffeegenai.netlify.app/",
     "url": "https://github.com/alokinfo30/CoffeeGen-AI",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:47:38Z"
+    "updatedAt": "2026-12-24T07:47:38Z",
+    "topics": []
   },
   {
     "id": 1082883098,
@@ -503,7 +557,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/drug-information-app",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:47:51Z"
+    "updatedAt": "2026-12-24T07:47:51Z",
+    "topics": []
   },
   {
     "id": 785521703,
@@ -514,7 +569,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/node_mongo_workerthread_csvupload",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:48:01Z"
+    "updatedAt": "2026-12-24T07:48:01Z",
+    "topics": []
   },
   {
     "id": 672867897,
@@ -525,7 +581,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/full-stack-blog-react-node-mongodb-firebase",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:49:07Z"
+    "updatedAt": "2026-12-24T07:49:07Z",
+    "topics": []
   },
   {
     "id": 1319309602,
@@ -536,7 +593,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/Ludo-royale",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:49:26Z"
+    "updatedAt": "2026-12-24T07:49:26Z",
+    "topics": []
   },
   {
     "id": 1354600388,
@@ -547,7 +605,8 @@
     "demoUrl": "https://coffeeradar.netlify.app/",
     "url": "https://github.com/alokinfo30/CoffeeRadar-",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:49:59Z"
+    "updatedAt": "2026-12-24T07:49:59Z",
+    "topics": []
   },
   {
     "id": 1291859056,
@@ -558,7 +617,8 @@
     "demoUrl": "https://carbon-footprint-assistant-b19u.onrender.com",
     "url": "https://github.com/alokinfo30/Carbon-Footprint-Assistant",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:50:17Z"
+    "updatedAt": "2026-12-24T07:50:17Z",
+    "topics": []
   },
   {
     "id": 1281449055,
@@ -569,7 +629,8 @@
     "demoUrl": "https://customer-support-agent-jv06.onrender.com",
     "url": "https://github.com/alokinfo30/Customer-Support-Agent",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:50:21Z"
+    "updatedAt": "2026-12-24T07:50:21Z",
+    "topics": []
   },
   {
     "id": 1277829321,
@@ -580,7 +641,8 @@
     "demoUrl": "https://prep-ai--ALOKSRIVASTAVA.replit.app",
     "url": "https://github.com/alokinfo30/PrepAI",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:50:57Z"
+    "updatedAt": "2026-12-24T07:50:57Z",
+    "topics": []
   },
   {
     "id": 1210353131,
@@ -591,7 +653,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/SkillSync",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:51:48Z"
+    "updatedAt": "2026-12-24T07:51:48Z",
+    "topics": []
   },
   {
     "id": 1203576254,
@@ -602,62 +665,8 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/Ludo-Infinity",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:51:54Z"
-  },
-  {
-    "id": 1193360991,
-    "nameWithOwner": "alokinfo30/Software-Development-Proposal",
-    "description": "For Daikibo’s Telemetry Live Dashboard",
-    "language": null,
-    "stars": 1,
-    "demoUrl": null,
-    "url": "https://github.com/alokinfo30/Software-Development-Proposal",
-    "visibility": "public",
-    "updatedAt": "2026-12-24T07:52:23Z"
-  },
-  {
-    "id": 1193538035,
-    "nameWithOwner": "alokinfo30/UML_class_diagram_design",
-    "description": "for a dynamically reconfigurable data processor",
-    "language": null,
-    "stars": 1,
-    "demoUrl": null,
-    "url": "https://github.com/alokinfo30/UML_class_diagram_design",
-    "visibility": "public",
-    "updatedAt": "2026-12-24T07:52:31Z"
-  },
-  {
-    "id": 1193569413,
-    "nameWithOwner": "alokinfo30/Normalized_Relational_Database_Schema",
-    "description": "To represent different entities and their relationships in an Entity Relationship Diagram (ERD)",
-    "language": null,
-    "stars": 1,
-    "demoUrl": null,
-    "url": "https://github.com/alokinfo30/Normalized_Relational_Database_Schema",
-    "visibility": "public",
-    "updatedAt": "2026-12-24T07:52:35Z"
-  },
-  {
-    "id": 1193586866,
-    "nameWithOwner": "alokinfo30/ETL-Extract-Transform-Load-",
-    "description": "To synchronize data from multiple CSV files into an SQLite database, to extract and manipulate data from multiple spreadsheets in Python",
-    "language": null,
-    "stars": 1,
-    "demoUrl": null,
-    "url": "https://github.com/alokinfo30/ETL-Extract-Transform-Load-",
-    "visibility": "public",
-    "updatedAt": "2026-12-24T07:52:40Z"
-  },
-  {
-    "id": 1193643501,
-    "nameWithOwner": "alokinfo30/Backpack_design_system",
-    "description": "to utilize the Backpack library for web application development.",
-    "language": null,
-    "stars": 1,
-    "demoUrl": null,
-    "url": "https://github.com/alokinfo30/Backpack_design_system",
-    "visibility": "public",
-    "updatedAt": "2026-12-24T07:53:13Z"
+    "updatedAt": "2026-12-24T07:51:54Z",
+    "topics": []
   },
   {
     "id": 1186971914,
@@ -668,17 +677,7 @@
     "demoUrl": null,
     "url": "https://github.com/alokinfo30/job-resume-matcher",
     "visibility": "public",
-    "updatedAt": "2026-12-24T07:53:19Z"
-  },
-  {
-    "id": 1169241108,
-    "nameWithOwner": "alokinfo30/OpenRole",
-    "description": "Built a fully automated, free job discovery system that aggregates daily job listings, filters them by skills, prevents duplicates, and prepares role-specific application drafts",
-    "language": null,
-    "stars": 1,
-    "demoUrl": null,
-    "url": "https://github.com/alokinfo30/OpenRole",
-    "visibility": "public",
-    "updatedAt": "2026-12-24T07:53:29Z"
+    "updatedAt": "2026-12-24T07:53:19Z",
+    "topics": []
   }
 ]

@@ -10,7 +10,7 @@ on:
       - "scripts/export_projects.py"
       - ".github/workflows/update-profile-projects.yml"
   schedule:
-    - cron: "17 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -32,11 +32,11 @@ jobs:
         run: python scripts/update_profile_projects.py
       - name: Commit updated project list
         run: |
-          if git diff --quiet -- README.md; then
+          git add README.md public/data/enterprise-projects.json
+          if git diff --cached --quiet -- README.md public/data/enterprise-projects.json; then
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
           git commit -m "chore: refresh live demo project list"
           git push

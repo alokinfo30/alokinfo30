@@ -43,7 +43,7 @@ export const FeaturedProjects: React.FC = () => {
     };
 
     void loadProjects();
-    const refreshInterval = window.setInterval(() => void loadProjects(), 60 * 60 * 1000);
+    const refreshInterval = window.setInterval(() => void loadProjects(), 5 * 60 * 1000);
 
     return () => {
       controller.abort();
@@ -74,7 +74,7 @@ export const FeaturedProjects: React.FC = () => {
             <div>
               <h2 className="text-2xl font-bold tracking-tight text-white">Featured Projects</h2>
               <p className="text-xs sm:text-sm text-slate-400">
-                Public and private GitHub projects · refreshed hourly
+                Public and private GitHub projects · refreshed every 5 minutes
               </p>
             </div>
           </div>

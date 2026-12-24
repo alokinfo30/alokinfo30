@@ -50,7 +50,11 @@ query($after: String) {
 
 def fetch_repositories():
     token = os.environ.get("ENTERPRISE_PROJECTS_TOKEN") or os.environ.get("GITHUB_TOKEN")
-    repositories = fetch_enterprise_repositories(token) if token else load_enterprise_repositories()
+    if token:
+        repositories = fetch_enterprise_repositories(token)
+        save_enterprise_repository_snapshot(repositories)
+    else:
+        repositories = load_enterprise_repositories()
     repositories_by_url = {}
     for repository in repositories:
         key = (
@@ -62,6 +66,31 @@ def fetch_repositories():
         if key:
             repositories_by_url.setdefault(key, repository)
     return list(repositories_by_url.values())
+
+
+def save_enterprise_repository_snapshot(repositories):
+    projects = []
+    for repository in repositories:
+        projects.append(
+            {
+                "id": repository.get("id"),
+                "nameWithOwner": repository.get("full_name"),
+                "description": repository.get("description") or "",
+                "language": repository.get("language"),
+                "stars": repository.get("stargazers_count", 0),
+                "demoUrl": repository.get("homepage"),
+                "url": None if repository.get("private") else repository.get("html_url"),
+                "visibility": "private" if repository.get("private") else "public",
+                "updatedAt": repository.get("updated_at"),
+                "topics": repository.get("topics") or [],
+            }
+        )
+
+    ENTERPRISE_PROJECTS.parent.mkdir(parents=True, exist_ok=True)
+    ENTERPRISE_PROJECTS.write_text(
+        json.dumps(projects, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
 
 
 def fetch_enterprise_repositories(token):
@@ -169,7 +198,7 @@ def load_enterprise_repositories():
                 "homepage": project.get("demoUrl"),
                 "html_url": project.get("url"),
                 "language": project.get("language"),
-                "topics": [],
+                "topics": project.get("topics") or [],
                 "stargazers_count": project.get("stars", 0),
                 "updated_at": project.get("updatedAt"),
                 "pushed_at": project.get("updatedAt"),
@@ -250,7 +279,7 @@ def render_projects(repositories):
         "  <tbody>\n"
         + "\n".join(rows)
         + "\n  </tbody>\n</table>\n\n"
-        "<p><sub>Updated hourly from the curated Enterprise list. Private repository source links are hidden; public repositories without a demo URL link to GitHub.</sub></p>"
+        "<p><sub>Updated every 5 minutes from the curated Enterprise list. Private repository source links are hidden; public repositories without a demo URL link to GitHub.</sub></p>"
     )
 
 
