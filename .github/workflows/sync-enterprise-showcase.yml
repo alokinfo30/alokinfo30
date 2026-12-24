@@ -82,11 +82,16 @@ jobs:
               }
 
               const lists = result.data?.viewer?.lists?.nodes || [];
-              const enterpriseList = lists.find(
-                (list) => list.name.trim().toLowerCase() === "enterprise"
-              );
+              const normalizedName = (list) => list.name.trim().toLowerCase();
+              const enterpriseList =
+                lists.find((list) => normalizedName(list) === "enterprise") ||
+                lists.find((list) => normalizedName(list).startsWith("enterprise "));
               if (!enterpriseList) {
-                throw new Error('Star list named "enterprise" not found.');
+                throw new Error(
+                  `Enterprise repository list not found. Available lists: ${
+                    lists.map(normalizedName).join(", ") || "(none)"
+                  }`
+                );
               }
 
               const items = enterpriseList.items;
