@@ -13,6 +13,9 @@ import {
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { PROFILE_INFO, SOCIAL_LINKS } from '../data/profileData';
+import banner from '../../assets/images/banner.png';
+import bannerLight from '../../assets/images/banner-light.png';
+import lanyard from '../../assets/images/lanyard.png';
 
 interface HeroBannerProps {
   darkMode: boolean;
@@ -46,10 +49,10 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ darkMode, onOpenContact 
           <picture>
             <source
               media="(prefers-color-scheme: light)"
-              srcSet={darkMode ? "/assets/images/banner.png?v=1" : "/assets/images/banner-light.png?v=1"}
+              srcSet={darkMode ? banner : bannerLight}
             />
             <img
-              src={darkMode ? "/assets/images/banner.png?v=1" : "/assets/images/banner-light.png?v=1"}
+              src={darkMode ? banner : bannerLight}
               alt="Alok Srivastava - Full-Stack Lead | Building Agentic AI Workflows"
               className="w-full h-auto object-cover transform group-hover:scale-[1.01] transition-transform duration-500"
             />
@@ -64,7 +67,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ darkMode, onOpenContact 
             <div className="absolute -inset-1 rounded-2xl bg-gradient-to-r from-pink-500 to-purple-600 opacity-30 group-hover:opacity-60 blur-md transition duration-300" />
             <div className="relative rounded-2xl overflow-hidden border border-slate-800 bg-[#0d1117] p-2 shadow-xl">
               <img
-                src="/assets/images/lanyard.png?v=1"
+                src={lanyard}
                 alt="Alok Srivastava Developer ID Badge"
                 className="w-72 sm:w-80 h-auto object-contain rounded-xl transform group-hover:rotate-1 transition-transform duration-300"
               />

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Sparkles, Terminal, Rocket, Repeat, BookOpen, Lightbulb } from 'lucide-react';
 import { PROFILE_INFO } from '../data/profileData';
+import sparkle from '../../sparkle.svg';
 
 export const PhilosophySection: React.FC = () => {
   return (
@@ -29,7 +30,7 @@ export const PhilosophySection: React.FC = () => {
         <div className="flex items-center justify-center my-6">
           <div className="p-4 rounded-2xl bg-[#0d1117]/60 border border-slate-800/80 shadow-2xl backdrop-blur-sm max-w-[520px] w-full">
             <img
-              src="/sparkle.svg?v=1"
+              src={sparkle}
               alt="Sparkle animation"
               className="w-full h-auto object-contain mx-auto"
             />

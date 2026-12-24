@@ -13,6 +13,7 @@ import {
   CheckCircle2
 } from 'lucide-react';
 import { SnakeGame } from './SnakeGame';
+import trophies from '../../assets/images/trophies.png';
 
 interface StatsShowcaseProps {
   darkMode: boolean;
@@ -227,7 +228,7 @@ export const StatsShowcase: React.FC<StatsShowcaseProps> = ({ darkMode }) => {
 
           <div className="flex items-center justify-center py-3 overflow-x-auto">
             <img
-              src="/assets/images/trophies.png?v=1"
+              src={trophies}
               alt="GitHub trophies"
               className="w-full max-w-[720px] h-auto object-contain rounded-xl min-w-[500px]"
             />

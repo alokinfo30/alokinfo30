@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { PROFILE_INFO, SOCIAL_LINKS } from '../data/profileData';
+import sparkle from '../../sparkle.svg';
 
 interface ContactSectionProps {
   onOpenModal: () => void;
@@ -125,7 +126,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenModal }) =
         {/* Sparkles Graphic & Thanks for visiting */}
         <div className="pt-6 flex flex-col items-center justify-center">
           <img
-            src="/sparkle.svg?v=1"
+            src={sparkle}
             alt="Sparkles"
             className="w-36 h-auto object-contain mx-auto mb-4 opacity-90"
           />
