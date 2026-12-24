@@ -120,18 +120,23 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://github.com/alokinfo30/WeatherForecast" target="_blank" rel="noopener noreferrer"><b>WeatherForecast</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
+      <td>JavaScript, TypeScript, HTML, CSS</td>
+      <td>Free Future Weather forecast upto 5 days and Past weather info for last 7 days. Using Chart.js for displaying graphs.</td>
+    </tr>
+    <tr>
       <td><b>neuro-city-ai</b><br/><sub>Source link hidden · Private · Enterprise list</sub></td>
-      <td>TypeScript</td>
+      <td>HTML, TypeScript, CSS</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
       <td><a href="https://omniserve.ai.studio/" target="_blank" rel="noopener noreferrer"><b>OmniServe-AI</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>TypeScript</td>
+      <td>HTML, TypeScript, CSS</td>
       <td>Multi-tenant SaaS platform for field service management, inventory, CRM, and worker dispatch with strict tenant data isolation.</td>
     </tr>
     <tr>
       <td><a href="https://github.com/alokinfo30/job-resume-matcher" target="_blank" rel="noopener noreferrer"><b>job-resume-matcher</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>JavaScript</td>
+      <td>JavaScript, HTML</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
@@ -151,251 +156,23 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
     </tr>
     <tr>
       <td><a href="https://customer-support-agent-jv06.onrender.com" target="_blank" rel="noopener noreferrer"><b>Customer-Support-Agent</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>Python</td>
+      <td>Python, JavaScript, CSS, HTML</td>
       <td>Multi-Agent Customer Support Automation system using CrewAI and OpenRouter</td>
     </tr>
     <tr>
       <td><a href="https://carbon-footprint-assistant-b19u.onrender.com" target="_blank" rel="noopener noreferrer"><b>Carbon-Footprint-Assistant</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>Python</td>
+      <td>Python, CSS, JavaScript, HTML</td>
       <td>AI-powered Carbon Footprint Assistant that helps individuals understand, track, and reduce their carbon footprint through personalized insights.</td>
     </tr>
     <tr>
       <td><a href="https://coffeeradar.netlify.app/" target="_blank" rel="noopener noreferrer"><b>CoffeeRadar-</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
+      <td>HTML, TypeScript, CSS</td>
       <td>A data-driven expansion agent for a coffee shop going national — using Gemini, BigQuery MCP Server, public bike-route datasets, enterprise defense-in-depth security, and real-time siting analytics.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/Ludo-royale" target="_blank" rel="noopener noreferrer"><b>Ludo-royale</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>Python</td>
-      <td>real-time multiplayer, offline play, and AI opponents</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/full-stack-blog-react-node-mongodb-firebase" target="_blank" rel="noopener noreferrer"><b>full-stack-blog-react-node-mongodb-firebase</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>JavaScript</td>
-      <td>View the project repository for implementation details.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/node_mongo_workerthread_csvupload" target="_blank" rel="noopener noreferrer"><b>node_mongo_workerthread_csvupload</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>JavaScript</td>
-      <td>View the project repository for implementation details.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/drug-information-app" target="_blank" rel="noopener noreferrer"><b>drug-information-app</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>View the project repository for implementation details.</td>
-    </tr>
-    <tr>
-      <td><a href="https://coffeegenai.netlify.app/" target="_blank" rel="noopener noreferrer"><b>CoffeeGen-AI</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Personalized coffee shop AI assistant powered by Google Agent Development Kit (ADK), RAG vector retrieval, and Gemini API on Cloud Run.</td>
-    </tr>
-    <tr>
-      <td><b>AlphaPulse-AI</b><br/><sub>Source link hidden · Private · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>AlphaPulse AI — Quantitative Reporting &amp; Analytics</td>
-    </tr>
-    <tr>
-      <td><a href="https://axiomops.netlify.app" target="_blank" rel="noopener noreferrer"><b>Axiom-Ops</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Axiom Ops | Autonomous B2B Operations &amp; AI Agent Systems  Enterprise autonomous AI agent infrastructure for US/UK scaling businesses. B2B lead generation, 24/7 helpdesk ticketing, and automated back-office workflows with zero-knowledge data security.</td>
-    </tr>
-    <tr>
-      <td><a href="https://planguardai.netlify.app" target="_blank" rel="noopener noreferrer"><b>PlanGuard-AI---Secure-Event-Engineering-Platform</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Zero-trust, AI-orchestrated event planning architecture with hardened prompt boundaries, mathematical financial modeling, automated milestone timelines, and interactive security test matrix.</td>
-    </tr>
-    <tr>
-      <td><a href="https://bolkhata-live.onrender.com/" target="_blank" rel="noopener noreferrer"><b>BolKhata-Live</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Real-time Hinglish voice operations agent for Indian wholesale &amp; kirana counters with live Khata ledger, inventory tracking, and HITL approvals.</td>
-    </tr>
-    <tr>
-      <td><a href="https://air-quality-assistant.netlify.app/" target="_blank" rel="noopener noreferrer"><b>Air-Quality-Assistant</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Urban Air Quality Assistant</td>
-    </tr>
-    <tr>
-      <td><a href="https://ytg3q7.csb.app/#/" target="_blank" rel="noopener noreferrer"><b>cinema-finder</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>JavaScript</td>
-      <td>Created with CodeSandbox</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/ShelfSync" target="_blank" rel="noopener noreferrer"><b>ShelfSync</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Synchronizing the physical shelves (Inventory) with the digital status (Discovery) and the member&#x27;s space (Seat Management).</td>
-    </tr>
-    <tr>
-      <td><a href="https://coding-task-factory.onrender.com/" target="_blank" rel="noopener noreferrer"><b>coding-task-factory</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>An AI-powered framework for generating structured software development tasks, reference implementations, automated tests, and validation reports from existing codebases.</td>
-    </tr>
-    <tr>
-      <td><a href="https://christmas-wishes-card.netlify.app" target="_blank" rel="noopener noreferrer"><b>Noel-Atelier-Interactive-Christmas-Greeting-Cards</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Craft, animate, and share bespoke luxury Christmas greeting cards with live calligraphy, falling snow, twinkling lights, and festive chimes.</td>
-    </tr>
-    <tr>
-      <td><a href="https://compops.onrender.com/" target="_blank" rel="noopener noreferrer"><b>compops</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>Python</td>
-      <td>This complete platform solves the software supply chain crisis by automatically detecting vulnerabilities, analyzing if they&#x27;re actually reachable, and creating pull requests to fix them - all at zero cost using free tiers and open-source tools</td>
-    </tr>
-    <tr>
-      <td><a href="https://gamebotai.netlify.app/" target="_blank" rel="noopener noreferrer"><b>Gamebot.ai</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Cross-platform Game with standard rules, local &amp; online multiplayer, ELO ratings, adaptive AI bots, camera gesture controls, and personalized Gemini game analysis.</td>
-    </tr>
-    <tr>
-      <td><a href="https://examcoach.netlify.app/" target="_blank" rel="noopener noreferrer"><b>StudyOS-AI---Adaptive-Multilingual-Exam-Coach</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>AI-powered adaptive learning, spaced repetition, multilingual concept mastery, and exam readiness platform for CBSE, ICSE, UP Board, JEE, and NEET.</td>
-    </tr>
-    <tr>
-      <td><a href="https://vaidiksutram.netlify.app/" target="_blank" rel="noopener noreferrer"><b>VaidikSutram---Zero-Knowledge-Cryptographic-Matrimonial-Sanctuary</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Zero-Knowledge Cryptographic Matrimonial Decision System with granular individual secret sharing, penetration-tested anti-hacking defense, Gemini 6-layer compatibility matrix, anti-bigamy civil registry audit, family consensus dashboard, and GPS safe meeting planner.</td>
-    </tr>
-    <tr>
-      <td><a href="https://omnib2bslot.netlify.app" target="_blank" rel="noopener noreferrer"><b>OmniSlot</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>OmniSlot B2B – Autonomous Idle Capacity &amp; Asset Sharing Marketplace, Autonomous B2B marketplace for commercial space and idle asset monetization, automated escrow payouts, smart IoT access, and dynamic micro-slot leasing.</td>
-    </tr>
-    <tr>
-      <td><a href="https://bharatbhoj.netlify.app" target="_blank" rel="noopener noreferrer"><b>Bharat-Bhojan</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Zero-Trust ONDC Hyperlocal Food Platform</td>
-    </tr>
-    <tr>
-      <td><a href="https://jobaibot.netlify.app" target="_blank" rel="noopener noreferrer"><b>Job-Search-Agent</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Automated Job Search Agent using CrewAI with asynchronous operations. This system will run daily, find jobs, customize resumes, and draft emails.</td>
-    </tr>
-    <tr>
-      <td><a href="https://goguardai.netlify.app" target="_blank" rel="noopener noreferrer"><b>RiskGuard-AI</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td> — Risk, Fraud &amp; Regulatory Intelligence Copilot, Autonomous Risk Scoring, Real-time Fraud Anomaly Detection &amp; Regulatory Compliance Copilot with RAG citation verification, SAR narrative drafting, and human-in-the-loop decision triage.</td>
-    </tr>
-    <tr>
-      <td><a href="https://election-assistant-h897.onrender.com/" target="_blank" rel="noopener noreferrer"><b>Election-Assistant</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>Python</td>
-      <td> AI-powered Election Assistant that helps users understand the election process, timelines, and steps in an interactive way.</td>
-    </tr>
-    <tr>
-      <td><a href="https://kavachbot.netlify.app" target="_blank" rel="noopener noreferrer"><b>Kavach-AI</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>An open source platform for responsible AI operations, providing automated red teaming, continuous control monitoring, and institutional knowledge transfer to ensure AI governance, security, and compliance across the development lifecycle.</td>
-    </tr>
-    <tr>
-      <td><b>FormalProof-Labs</b><br/><sub>Source link hidden · Private · Enterprise list</sub></td>
-      <td>JavaScript</td>
-      <td>A cloud platform for automated formal verification of mathematical proofs. This will include all files, code, and configurations needed.</td>
-    </tr>
-    <tr>
-      <td><a href="https://daysyncbot.netlify.app" target="_blank" rel="noopener noreferrer"><b>DailySync</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Personal productivity agent for business operations—checking sales, tracking inventory, automating daily workflows with PromptGuard defense, server-side cart validation, RAG cosine search, telemetry, and rate limiting deployed on Cloud Run.</td>
-    </tr>
-    <tr>
-      <td><a href="https://multiplexathome.netlify.app/" target="_blank" rel="noopener noreferrer"><b>Digital-Multiplex</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>JavaScript</td>
-      <td>Digital Multiplex Movie Theatre Multi Agent System </td>
-    </tr>
-    <tr>
-      <td><b>Stadium-AI</b><br/><sub>Source link hidden · Private · Enterprise list</sub></td>
-      <td>HTML</td>
-      <td>Complete AI-Powered Stadium Operations &amp; Fan Experience Platform for FIFA World Cup 2026</td>
-    </tr>
-    <tr>
-      <td><b>care-ai</b><br/><sub>Source link hidden · Private · Enterprise list</sub></td>
-      <td>Python</td>
-      <td>AI-Powered Smartphone-as-a-Robotic Care</td>
-    </tr>
-    <tr>
-      <td><a href="https://intellecta-861u.onrender.com/" target="_blank" rel="noopener noreferrer"><b>Intellecta</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>Python</td>
-      <td>Decision Intelligence Platform using CrewAI with OpenRouter multi-model support. This platform helps communities analyze data, generate insights, and make better decisions.</td>
-    </tr>
-    <tr>
-      <td><a href="https://project-brain-aloo.onrender.com" target="_blank" rel="noopener noreferrer"><b>Project-Brain</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>Python</td>
-      <td>Automated Project Planning, Estimation, and Allocation System</td>
-    </tr>
-    <tr>
-      <td><a href="https://blogai-u00g.onrender.com" target="_blank" rel="noopener noreferrer"><b>BlogAI</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>Python</td>
-      <td>Multi-Agent AI Article Generator using CrewAI Framework</td>
-    </tr>
-    <tr>
-      <td><a href="https://1clickjob.netlify.app/" target="_blank" rel="noopener noreferrer"><b>AutoApply-HITL-Engine</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Production-grade, zero-cost Human-in-the-Loop (HITL) job application engine with multi-country ATS resume generation, Telegram/Discord alerts, AI voice mock interviews, automated scheduling, and skill gap analytics. </td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/pgmates" target="_blank" rel="noopener noreferrer"><b>pgmates</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>Not specified</td>
-      <td>View the project repository for implementation details.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/Vidhi-ai" target="_blank" rel="noopener noreferrer"><b>Vidhi-ai</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>Not specified</td>
-      <td>full-stack AI-powered matrimonial platform that blends agentic AI automation, strict verification workflows, and intelligent matchmaking pipelines. </td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/cricket-ai" target="_blank" rel="noopener noreferrer"><b>cricket-ai</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>JavaScript</td>
-      <td>Cricket Manager &amp; Simulator using CrewAI, OpenRouter free models, and Agentic AI. The project uses FastAPI for the backend, a simple HTML/JS frontend, and follows SOLID principles with appropriate design patterns.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/battle-blocks-arena" target="_blank" rel="noopener noreferrer"><b>battle-blocks-arena</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>HTML</td>
-      <td>View the project repository for implementation details.</td>
-    </tr>
-    <tr>
-      <td><a href="https://staskma.streamlit.app/" target="_blank" rel="noopener noreferrer"><b>smart-task-manager</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>Python</td>
-      <td>An AI-powered task assistant using Streamlit and Gemma, featuring automated analysis, persistent history, and real-time productivity metrics tracking</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/medicines" target="_blank" rel="noopener noreferrer"><b>medicines</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>View the project repository for implementation details.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/shortanyurl" target="_blank" rel="noopener noreferrer"><b>shortanyurl</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>JavaScript</td>
-      <td>View the project repository for implementation details.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/calculator" target="_blank" rel="noopener noreferrer"><b>calculator</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>JavaScript</td>
-      <td>Reactjs Based Calculator</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/WeatherForecast" target="_blank" rel="noopener noreferrer"><b>WeatherForecast</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>Free Future Weather forecast upto 5 days and Past weather info for last 7 days. Using Chart.js for displaying graphs.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/institute-voice" target="_blank" rel="noopener noreferrer"><b>institute-voice</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>View the project repository for implementation details.</td>
-    </tr>
-    <tr>
-      <td><a href="https://alok-srivastava.netlify.app/" target="_blank" rel="noopener noreferrer"><b>Dynamic-Portfolio</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
-      <td>JavaScript</td>
-      <td>dynamic portfolio web application using the REHALT framework, CrewAI, and OpenRouter with strict JSON Schema validation.</td>
-    </tr>
-    <tr>
-      <td><a href="https://vikram-software.onrender.com/" target="_blank" rel="noopener noreferrer"><b>vikram-software-solutions</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>JavaScript</td>
-      <td>Role-based enterprise portal for managing projects, users, and client services efficiently</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/alokinfo30/Quantum-AI" target="_blank" rel="noopener noreferrer"><b>Quantum-AI</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
-      <td>TypeScript</td>
-      <td>An advanced, quantum-themed AI research interface with high-fidelity interactions and generative intelligence.</td>
     </tr>
   </tbody>
 </table>
+
+<p><sub>Showing the 10 most recently updated projects. <a href="https://alokinfo30.github.io/alokinfo30/#projects">Browse all 50 projects with pagination</a>.</sub></p>
 
 <p><sub>Updated every 5 minutes from the curated Enterprise list. Private repository source links are hidden; public repositories without a demo URL link to GitHub.</sub></p>
 <!-- END: dynamic-project-demos -->

@@ -33,6 +33,9 @@ def export_projects():
                 "homepage": repository["homepage"] if has_live_demo(repository) else None,
                 "html_url": None if is_private else html_url,
                 "language": repository.get("language"),
+                "languages": repository.get("languages") or (
+                    [repository["language"]] if repository.get("language") else []
+                ),
                 "topics": repository.get("topics") or [],
                 "stargazers_count": repository.get("stargazers_count", 0),
                 "updated_at": repository.get("updated_at"),

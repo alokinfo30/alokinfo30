@@ -16,7 +16,7 @@ GRAPHQL_API_URL = "https://api.github.com/graphql"
 GRAPHQL_QUERY = """
 query($after: String) {
   viewer {
-    lists(first: 100) {
+    lists(first: 20) {
       nodes {
         name
         items(first: 100, after: $after) {
@@ -32,6 +32,9 @@ query($after: String) {
               isPrivate
               updatedAt
               primaryLanguage { name }
+              languages(first: 100) {
+                nodes { name }
+              }
               repositoryTopics(first: 20) {
                 nodes {
                   topic { name }
@@ -82,6 +85,9 @@ def save_enterprise_repository_snapshot(repositories):
                 "url": None if repository.get("private") else repository.get("html_url"),
                 "visibility": "private" if repository.get("private") else "public",
                 "updatedAt": repository.get("updated_at"),
+                "languages": repository.get("languages") or (
+                    [repository["language"]] if repository.get("language") else []
+                ),
                 "topics": repository.get("topics") or [],
             }
         )
@@ -154,6 +160,11 @@ def fetch_enterprise_repositories(token):
                     "homepage": repository.get("homepageUrl"),
                     "html_url": repository.get("url"),
                     "language": (repository.get("primaryLanguage") or {}).get("name"),
+                    "languages": [
+                        language["name"]
+                        for language in (repository.get("languages") or {}).get("nodes") or []
+                        if language and language.get("name")
+                    ],
                     "topics": topics,
                     "stargazers_count": repository.get("stargazerCount", 0),
                     "updated_at": repository.get("updatedAt"),
@@ -198,6 +209,9 @@ def load_enterprise_repositories():
                 "homepage": project.get("demoUrl"),
                 "html_url": project.get("url"),
                 "language": project.get("language"),
+                "languages": project.get("languages") or (
+                    [project["language"]] if project.get("language") else []
+                ),
                 "topics": project.get("topics") or [],
                 "stargazers_count": project.get("stars", 0),
                 "updated_at": project.get("updatedAt"),
@@ -243,7 +257,7 @@ def render_projects(repositories):
         return "<p>No GitHub projects are currently listed.</p>"
 
     rows = []
-    for project in projects:
+    for project in projects[:10]:
         name = html.escape(project.get("name") or "Untitled project")
         if has_live_demo(project):
             project_url = html.escape(project["homepage"], quote=True)
@@ -254,7 +268,10 @@ def render_projects(repositories):
         else:
             project_url = html.escape(project.get("html_url") or f"https://github.com/alokinfo30/{project.get('name', '')}", quote=True)
             link_label = "GitHub repository"
-        language = html.escape(project.get("language") or "Not specified")
+        languages = project.get("languages") or (
+            [project["language"]] if project.get("language") else []
+        )
+        language = html.escape(", ".join(languages) or "Not specified")
         visibility = "Private" if project.get("private") else "Public"
         membership = " · Enterprise list" if project.get("enterprise_list") else ""
         description = html.escape(project.get("description") or ("Explore this live demo." if has_live_demo(project) else "View the project repository for implementation details."))
@@ -279,6 +296,7 @@ def render_projects(repositories):
         "  <tbody>\n"
         + "\n".join(rows)
         + "\n  </tbody>\n</table>\n\n"
+        f'<p><sub>Showing the 10 most recently updated projects. <a href="https://alokinfo30.github.io/alokinfo30/#projects">Browse all {len(projects)} projects with pagination</a>.</sub></p>\n\n'
         "<p><sub>Updated every 5 minutes from the curated Enterprise list. Private repository source links are hidden; public repositories without a demo URL link to GitHub.</sub></p>"
     )
 

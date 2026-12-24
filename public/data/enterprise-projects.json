@@ -9,6 +9,12 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-11-05T00:35:42Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS",
+      "JavaScript"
+    ],
     "topics": []
   },
   {
@@ -21,6 +27,7 @@
     "url": "https://github.com/alokinfo30/pgmates",
     "visibility": "public",
     "updatedAt": "2026-10-07T10:48:49Z",
+    "languages": [],
     "topics": []
   },
   {
@@ -33,6 +40,12 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-16T02:55:43Z",
+    "languages": [
+      "JavaScript",
+      "CSS",
+      "HTML",
+      "TypeScript"
+    ],
     "topics": []
   },
   {
@@ -45,6 +58,16 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-08T05:24:09Z",
+    "languages": [
+      "C",
+      "PowerShell",
+      "Batchfile",
+      "Python",
+      "Procfile",
+      "JavaScript",
+      "CSS",
+      "HTML"
+    ],
     "topics": []
   },
   {
@@ -57,6 +80,13 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-08T05:25:42Z",
+    "languages": [
+      "Dockerfile",
+      "Python",
+      "CSS",
+      "JavaScript",
+      "HTML"
+    ],
     "topics": []
   },
   {
@@ -69,6 +99,12 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-08T05:26:30Z",
+    "languages": [
+      "Python",
+      "CSS",
+      "JavaScript",
+      "HTML"
+    ],
     "topics": []
   },
   {
@@ -81,6 +117,13 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-08T05:27:06Z",
+    "languages": [
+      "Python",
+      "CSS",
+      "JavaScript",
+      "HTML",
+      "Dockerfile"
+    ],
     "topics": []
   },
   {
@@ -93,6 +136,7 @@
     "url": "https://github.com/alokinfo30/Vidhi-ai",
     "visibility": "public",
     "updatedAt": "2026-10-07T10:46:42Z",
+    "languages": [],
     "topics": []
   },
   {
@@ -105,6 +149,12 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-08T05:28:03Z",
+    "languages": [
+      "Python",
+      "CSS",
+      "JavaScript",
+      "HTML"
+    ],
     "topics": []
   },
   {
@@ -117,6 +167,15 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-08T05:28:36Z",
+    "languages": [
+      "Python",
+      "CSS",
+      "JavaScript",
+      "HTML",
+      "Batchfile",
+      "Shell",
+      "Procfile"
+    ],
     "topics": []
   },
   {
@@ -129,6 +188,12 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-11-10T22:11:11Z",
+    "languages": [
+      "HTML",
+      "JavaScript",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -141,6 +206,11 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-08T05:30:02Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -153,6 +223,11 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-12-24T08:46:16Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -165,6 +240,11 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-12-23T19:03:51Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -177,6 +257,12 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-12-24T05:22:44Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS",
+      "JavaScript"
+    ],
     "topics": [
       "board-games",
       "board-games-online",
@@ -210,6 +296,11 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-08T04:38:47Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -222,6 +313,13 @@
     "url": "https://github.com/alokinfo30/cricket-ai",
     "visibility": "public",
     "updatedAt": "2026-10-07T10:46:05Z",
+    "languages": [
+      "Procfile",
+      "Python",
+      "CSS",
+      "HTML",
+      "JavaScript"
+    ],
     "topics": []
   },
   {
@@ -234,6 +332,13 @@
     "url": "https://github.com/alokinfo30/compops",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:06:38Z",
+    "languages": [
+      "Python",
+      "Shell",
+      "CSS",
+      "JavaScript",
+      "HTML"
+    ],
     "topics": []
   },
   {
@@ -246,6 +351,13 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-08T05:34:17Z",
+    "languages": [
+      "Makefile",
+      "Python",
+      "Shell",
+      "JavaScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -258,6 +370,16 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-08T05:34:44Z",
+    "languages": [
+      "Dockerfile",
+      "Procfile",
+      "Python",
+      "HTML",
+      "JavaScript",
+      "CSS",
+      "TypeScript",
+      "Shell"
+    ],
     "topics": []
   },
   {
@@ -270,18 +392,12 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-08T05:35:54Z",
-    "topics": []
-  },
-  {
-    "id": 1215295816,
-    "nameWithOwner": "alokinfo30/battle-blocks-arena",
-    "description": "",
-    "language": "HTML",
-    "stars": 1,
-    "demoUrl": null,
-    "url": "https://github.com/alokinfo30/battle-blocks-arena",
-    "visibility": "public",
-    "updatedAt": "2026-10-07T10:41:40Z",
+    "languages": [
+      "Python",
+      "CSS",
+      "JavaScript",
+      "HTML"
+    ],
     "topics": []
   },
   {
@@ -294,66 +410,12 @@
     "url": "https://github.com/alokinfo30/smart-task-manager",
     "visibility": "public",
     "updatedAt": "2026-10-07T10:40:48Z",
-    "topics": []
-  },
-  {
-    "id": 1078688824,
-    "nameWithOwner": "alokinfo30/medicines",
-    "description": "",
-    "language": "TypeScript",
-    "stars": 1,
-    "demoUrl": null,
-    "url": "https://github.com/alokinfo30/medicines",
-    "visibility": "public",
-    "updatedAt": "2026-10-07T10:39:14Z",
-    "topics": []
-  },
-  {
-    "id": 665423685,
-    "nameWithOwner": "alokinfo30/shortanyurl",
-    "description": "",
-    "language": "JavaScript",
-    "stars": 1,
-    "demoUrl": null,
-    "url": "https://github.com/alokinfo30/shortanyurl",
-    "visibility": "public",
-    "updatedAt": "2026-10-07T10:38:59Z",
-    "topics": []
-  },
-  {
-    "id": 601590333,
-    "nameWithOwner": "alokinfo30/calculator",
-    "description": "Reactjs Based Calculator",
-    "language": "JavaScript",
-    "stars": 1,
-    "demoUrl": null,
-    "url": "https://github.com/alokinfo30/calculator",
-    "visibility": "public",
-    "updatedAt": "2026-10-07T10:38:41Z",
-    "topics": []
-  },
-  {
-    "id": 258685835,
-    "nameWithOwner": "alokinfo30/WeatherForecast",
-    "description": "Free Future Weather forecast upto 5 days and Past weather info for last 7 days. Using Chart.js for displaying graphs.",
-    "language": "TypeScript",
-    "stars": 1,
-    "demoUrl": "",
-    "url": "https://github.com/alokinfo30/WeatherForecast",
-    "visibility": "public",
-    "updatedAt": "2026-10-07T10:37:42Z",
-    "topics": []
-  },
-  {
-    "id": 1091594467,
-    "nameWithOwner": "alokinfo30/institute-voice",
-    "description": "",
-    "language": "TypeScript",
-    "stars": 1,
-    "demoUrl": null,
-    "url": "https://github.com/alokinfo30/institute-voice",
-    "visibility": "public",
-    "updatedAt": "2026-10-07T10:36:58Z",
+    "languages": [
+      "Python",
+      "JavaScript",
+      "Dockerfile",
+      "TypeScript"
+    ],
     "topics": []
   },
   {
@@ -366,6 +428,12 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-07T10:34:43Z",
+    "languages": [
+      "CSS",
+      "HTML",
+      "JavaScript",
+      "TypeScript"
+    ],
     "topics": []
   },
   {
@@ -378,6 +446,12 @@
     "url": "https://github.com/alokinfo30/vikram-software-solutions",
     "visibility": "public",
     "updatedAt": "2026-10-07T10:32:02Z",
+    "languages": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Batchfile"
+    ],
     "topics": []
   },
   {
@@ -390,6 +464,11 @@
     "url": "https://github.com/alokinfo30/Quantum-AI",
     "visibility": "public",
     "updatedAt": "2026-10-07T10:30:05Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -402,6 +481,14 @@
     "url": "https://github.com/alokinfo30/RiskGuard-AI",
     "visibility": "public",
     "updatedAt": "2026-10-12T22:01:39Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS",
+      "Dockerfile",
+      "Shell",
+      "PLpgSQL"
+    ],
     "topics": []
   },
   {
@@ -414,6 +501,12 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-10-28T16:24:39Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS",
+      "JavaScript"
+    ],
     "topics": []
   },
   {
@@ -426,6 +519,11 @@
     "url": "https://github.com/alokinfo30/Noel-Atelier-Interactive-Christmas-Greeting-Cards",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:45:43Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -438,6 +536,11 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-12-24T08:54:21Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -450,6 +553,11 @@
     "url": "https://github.com/alokinfo30/coding-task-factory",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:46:01Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -462,6 +570,12 @@
     "url": "https://github.com/alokinfo30/ShelfSync",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:46:08Z",
+    "languages": [
+      "JavaScript",
+      "TypeScript",
+      "CSS",
+      "Dockerfile"
+    ],
     "topics": []
   },
   {
@@ -474,6 +588,10 @@
     "url": "https://github.com/alokinfo30/cinema-finder",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:46:16Z",
+    "languages": [
+      "HTML",
+      "JavaScript"
+    ],
     "topics": []
   },
   {
@@ -486,6 +604,12 @@
     "url": "https://github.com/alokinfo30/Air-Quality-Assistant",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:46:21Z",
+    "languages": [
+      "HTML",
+      "JavaScript",
+      "CSS",
+      "TypeScript"
+    ],
     "topics": []
   },
   {
@@ -498,6 +622,13 @@
     "url": "https://github.com/alokinfo30/BolKhata-Live",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:46:27Z",
+    "languages": [
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "Dockerfile"
+    ],
     "topics": []
   },
   {
@@ -510,6 +641,12 @@
     "url": "https://github.com/alokinfo30/PlanGuard-AI---Secure-Event-Engineering-Platform",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:46:52Z",
+    "languages": [
+      "HTML",
+      "JavaScript",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -522,6 +659,11 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-12-24T07:47:26Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -534,6 +676,11 @@
     "url": null,
     "visibility": "private",
     "updatedAt": "2026-12-24T07:47:34Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -546,6 +693,11 @@
     "url": "https://github.com/alokinfo30/CoffeeGen-AI",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:47:38Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -558,6 +710,10 @@
     "url": "https://github.com/alokinfo30/drug-information-app",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:47:51Z",
+    "languages": [
+      "JavaScript",
+      "TypeScript"
+    ],
     "topics": []
   },
   {
@@ -570,6 +726,9 @@
     "url": "https://github.com/alokinfo30/node_mongo_workerthread_csvupload",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:48:01Z",
+    "languages": [
+      "JavaScript"
+    ],
     "topics": []
   },
   {
@@ -582,6 +741,11 @@
     "url": "https://github.com/alokinfo30/full-stack-blog-react-node-mongodb-firebase",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:49:07Z",
+    "languages": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -594,6 +758,12 @@
     "url": "https://github.com/alokinfo30/Ludo-royale",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:49:26Z",
+    "languages": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -606,6 +776,11 @@
     "url": "https://github.com/alokinfo30/CoffeeRadar-",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:49:59Z",
+    "languages": [
+      "HTML",
+      "TypeScript",
+      "CSS"
+    ],
     "topics": []
   },
   {
@@ -618,6 +793,12 @@
     "url": "https://github.com/alokinfo30/Carbon-Footprint-Assistant",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:50:17Z",
+    "languages": [
+      "Python",
+      "CSS",
+      "JavaScript",
+      "HTML"
+    ],
     "topics": []
   },
   {
@@ -630,6 +811,12 @@
     "url": "https://github.com/alokinfo30/Customer-Support-Agent",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:50:21Z",
+    "languages": [
+      "Python",
+      "JavaScript",
+      "CSS",
+      "HTML"
+    ],
     "topics": []
   },
   {
@@ -642,6 +829,7 @@
     "url": "https://github.com/alokinfo30/PrepAI",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:50:57Z",
+    "languages": [],
     "topics": []
   },
   {
@@ -654,6 +842,9 @@
     "url": "https://github.com/alokinfo30/SkillSync",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:51:48Z",
+    "languages": [
+      "Python"
+    ],
     "topics": []
   },
   {
@@ -666,6 +857,7 @@
     "url": "https://github.com/alokinfo30/Ludo-Infinity",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:51:54Z",
+    "languages": [],
     "topics": []
   },
   {
@@ -678,6 +870,28 @@
     "url": "https://github.com/alokinfo30/job-resume-matcher",
     "visibility": "public",
     "updatedAt": "2026-12-24T07:53:19Z",
+    "languages": [
+      "JavaScript",
+      "HTML"
+    ],
+    "topics": []
+  },
+  {
+    "id": 258685835,
+    "nameWithOwner": "alokinfo30/WeatherForecast",
+    "description": "Free Future Weather forecast upto 5 days and Past weather info for last 7 days. Using Chart.js for displaying graphs.",
+    "language": "TypeScript",
+    "stars": 1,
+    "demoUrl": "",
+    "url": "https://github.com/alokinfo30/WeatherForecast",
+    "visibility": "public",
+    "updatedAt": "2026-12-24T14:53:49Z",
+    "languages": [
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS"
+    ],
     "topics": []
   }
 ]

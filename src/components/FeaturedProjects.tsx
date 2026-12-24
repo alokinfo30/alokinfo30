@@ -8,6 +8,7 @@ interface GitHubRepository {
   homepage: string | null;
   html_url: string | null;
   language: string | null;
+  languages: string[];
   topics: string[];
   stargazers_count: number;
   updated_at: string;
@@ -131,7 +132,7 @@ export const FeaturedProjects: React.FC = () => {
                 </p>
 
                 <div className="flex flex-wrap gap-1.5 mb-5">
-                  {[project.language, ...project.topics].filter((tech): tech is string => Boolean(tech)).map((tech) => (
+                  {[...(project.languages || (project.language ? [project.language] : [])), ...project.topics].filter((tech): tech is string => Boolean(tech)).map((tech) => (
                     <span
                       key={tech}
                       className="px-2.5 py-0.5 rounded-md text-xs font-mono font-medium bg-slate-800/90 text-pink-300 border border-pink-500/20"
