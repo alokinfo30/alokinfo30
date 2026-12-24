@@ -116,536 +116,536 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
 <!-- START: dynamic-project-demos -->
 <table width="100%">
   <thead>
-    <tr><th align="left">Project demo</th><th align="left">Language</th><th align="left">Description</th></tr>
+    <tr><th align="left">Project</th><th align="left">Language</th><th align="left">Description</th></tr>
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://christmas-wishes-card.netlify.app" target="_blank" rel="noopener noreferrer"><b>Noel-Atelier-Interactive-Christmas-Greeting-Cards</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://christmas-wishes-card.netlify.app" target="_blank" rel="noopener noreferrer"><b>Noel-Atelier-Interactive-Christmas-Greeting-Cards</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Craft, animate, and share bespoke luxury Christmas greeting cards with live calligraphy, falling snow, twinkling lights, and festive chimes.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/institute-voice" target="_blank" rel="noopener noreferrer"><b>institute-voice</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/institute-voice" target="_blank" rel="noopener noreferrer"><b>institute-voice</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/neuro-city-ai" target="_blank" rel="noopener noreferrer"><b>neuro-city-ai</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/neuro-city-ai" target="_blank" rel="noopener noreferrer"><b>neuro-city-ai</b></a><br/><sub>GitHub repository · Private · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://coding-task-factory.onrender.com/" target="_blank" rel="noopener noreferrer"><b>coding-task-factory</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://coding-task-factory.onrender.com/" target="_blank" rel="noopener noreferrer"><b>coding-task-factory</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>An AI-powered framework for generating structured software development tasks, reference implementations, automated tests, and validation reports from existing codebases.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/ShelfSync" target="_blank" rel="noopener noreferrer"><b>ShelfSync</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/ShelfSync" target="_blank" rel="noopener noreferrer"><b>ShelfSync</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Synchronizing the physical shelves (Inventory) with the digital status (Discovery) and the member&#x27;s space (Seat Management).</td>
     </tr>
     <tr>
-      <td><a href="https://ytg3q7.csb.app/#/" target="_blank" rel="noopener noreferrer"><b>cinema-finder</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://ytg3q7.csb.app/#/" target="_blank" rel="noopener noreferrer"><b>cinema-finder</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>JavaScript</td>
       <td>Created with CodeSandbox</td>
     </tr>
     <tr>
-      <td><a href="https://air-quality-assistant.netlify.app/" target="_blank" rel="noopener noreferrer"><b>Air-Quality-Assistant</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://air-quality-assistant.netlify.app/" target="_blank" rel="noopener noreferrer"><b>Air-Quality-Assistant</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Urban Air Quality Assistant</td>
     </tr>
     <tr>
-      <td><a href="https://bolkhata-live.onrender.com/" target="_blank" rel="noopener noreferrer"><b>BolKhata-Live</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://bolkhata-live.onrender.com/" target="_blank" rel="noopener noreferrer"><b>BolKhata-Live</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Real-time Hinglish voice operations agent for Indian wholesale &amp; kirana counters with live Khata ledger, inventory tracking, and HITL approvals.</td>
     </tr>
     <tr>
-      <td><a href="https://vaidiksutram.netlify.app/" target="_blank" rel="noopener noreferrer"><b>VaidikSutram---Zero-Knowledge-Cryptographic-Matrimonial-Sanctuary</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://vaidiksutram.netlify.app/" target="_blank" rel="noopener noreferrer"><b>VaidikSutram---Zero-Knowledge-Cryptographic-Matrimonial-Sanctuary</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Zero-Knowledge Cryptographic Matrimonial Decision System with granular individual secret sharing, penetration-tested anti-hacking defense, Gemini 6-layer compatibility matrix, anti-bigamy civil registry audit, family consensus dashboard, and GPS safe meeting planner.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/task-manager" target="_blank" rel="noopener noreferrer"><b>task-manager</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/task-manager" target="_blank" rel="noopener noreferrer"><b>task-manager</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/flow-guide" target="_blank" rel="noopener noreferrer"><b>flow-guide</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/flow-guide" target="_blank" rel="noopener noreferrer"><b>flow-guide</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>Not specified</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/deeplearning" target="_blank" rel="noopener noreferrer"><b>deeplearning</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/deeplearning" target="_blank" rel="noopener noreferrer"><b>deeplearning</b></a><br/><sub>GitHub repository · Private</sub></td>
       <td>Not specified</td>
       <td>Concept</td>
     </tr>
     <tr>
-      <td><a href="https://omnib2bslot.netlify.app" target="_blank" rel="noopener noreferrer"><b>OmniSlot</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://omnib2bslot.netlify.app" target="_blank" rel="noopener noreferrer"><b>OmniSlot</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>OmniSlot B2B – Autonomous Idle Capacity &amp; Asset Sharing Marketplace, Autonomous B2B marketplace for commercial space and idle asset monetization, automated escrow payouts, smart IoT access, and dynamic micro-slot leasing.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/deploymydemoapp" target="_blank" rel="noopener noreferrer"><b>deploymydemoapp</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/deploymydemoapp" target="_blank" rel="noopener noreferrer"><b>deploymydemoapp</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/Taskmanager" target="_blank" rel="noopener noreferrer"><b>Taskmanager</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/Taskmanager" target="_blank" rel="noopener noreferrer"><b>Taskmanager</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>PHP</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://planguardai.netlify.app" target="_blank" rel="noopener noreferrer"><b>PlanGuard-AI---Secure-Event-Engineering-Platform</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://planguardai.netlify.app" target="_blank" rel="noopener noreferrer"><b>PlanGuard-AI---Secure-Event-Engineering-Platform</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Zero-trust, AI-orchestrated event planning architecture with hardened prompt boundaries, mathematical financial modeling, automated milestone timelines, and interactive security test matrix.</td>
     </tr>
     <tr>
-      <td><a href="https://bharatbhoj.netlify.app" target="_blank" rel="noopener noreferrer"><b>Bharat-Bhojan</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://bharatbhoj.netlify.app" target="_blank" rel="noopener noreferrer"><b>Bharat-Bhojan</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Zero-Trust ONDC Hyperlocal Food Platform</td>
     </tr>
     <tr>
-      <td><a href="https://kavachbot.netlify.app" target="_blank" rel="noopener noreferrer"><b>Kavach-AI</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://kavachbot.netlify.app" target="_blank" rel="noopener noreferrer"><b>Kavach-AI</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>An open source platform for responsible AI operations, providing automated red teaming, continuous control monitoring, and institutional knowledge transfer to ensure AI governance, security, and compliance across the development lifecycle.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/Laravel10-Product-Cart" target="_blank" rel="noopener noreferrer"><b>Laravel10-Product-Cart</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/Laravel10-Product-Cart" target="_blank" rel="noopener noreferrer"><b>Laravel10-Product-Cart</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>PHP</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://axiomops.netlify.app" target="_blank" rel="noopener noreferrer"><b>Axiom-Ops</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://axiomops.netlify.app" target="_blank" rel="noopener noreferrer"><b>Axiom-Ops</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Axiom Ops | Autonomous B2B Operations &amp; AI Agent Systems  Enterprise autonomous AI agent infrastructure for US/UK scaling businesses. B2B lead generation, 24/7 helpdesk ticketing, and automated back-office workflows with zero-knowledge data security.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/AlphaPulse-AI" target="_blank" rel="noopener noreferrer"><b>AlphaPulse-AI</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/AlphaPulse-AI" target="_blank" rel="noopener noreferrer"><b>AlphaPulse-AI</b></a><br/><sub>GitHub repository · Private · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>AlphaPulse AI — Quantitative Reporting &amp; Analytics</td>
     </tr>
     <tr>
-      <td><a href="https://coffeegenai.netlify.app/" target="_blank" rel="noopener noreferrer"><b>CoffeeGen-AI</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://coffeegenai.netlify.app/" target="_blank" rel="noopener noreferrer"><b>CoffeeGen-AI</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Personalized coffee shop AI assistant powered by Google Agent Development Kit (ADK), RAG vector retrieval, and Gemini API on Cloud Run.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/drug-information-app" target="_blank" rel="noopener noreferrer"><b>drug-information-app</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/drug-information-app" target="_blank" rel="noopener noreferrer"><b>drug-information-app</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://jobaibot.netlify.app" target="_blank" rel="noopener noreferrer"><b>Job-Search-Agent</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://jobaibot.netlify.app" target="_blank" rel="noopener noreferrer"><b>Job-Search-Agent</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Automated Job Search Agent using CrewAI with asynchronous operations. This system will run daily, find jobs, customize resumes, and draft emails.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/node_mongo_workerthread_csvupload" target="_blank" rel="noopener noreferrer"><b>node_mongo_workerthread_csvupload</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/node_mongo_workerthread_csvupload" target="_blank" rel="noopener noreferrer"><b>node_mongo_workerthread_csvupload</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://goguardai.netlify.app" target="_blank" rel="noopener noreferrer"><b>RiskGuard-AI</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://goguardai.netlify.app" target="_blank" rel="noopener noreferrer"><b>RiskGuard-AI</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td> — Risk, Fraud &amp; Regulatory Intelligence Copilot, Autonomous Risk Scoring, Real-time Fraud Anomaly Detection &amp; Regulatory Compliance Copilot with RAG citation verification, SAR narrative drafting, and human-in-the-loop decision triage.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/redux-toolkit-counter" target="_blank" rel="noopener noreferrer"><b>redux-toolkit-counter</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/redux-toolkit-counter" target="_blank" rel="noopener noreferrer"><b>redux-toolkit-counter</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>Building a Counter App with Redux Toolkit: A Journey in State Management, create a dynamic Counter App using the Redux Toolkit library, a powerful tool that streamlines the process of managing state in React applications.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/RepoList-GraphQL-Reactjs" target="_blank" rel="noopener noreferrer"><b>RepoList-GraphQL-Reactjs</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/RepoList-GraphQL-Reactjs" target="_blank" rel="noopener noreferrer"><b>RepoList-GraphQL-Reactjs</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>This project is a simple web application that allows users to view a list of repositories from GitHub. The application is built using Reactjs and GraphQL. GraphQL is a query language that allows users to specify exactly the data they want to retrieve from the server. This makes it a good fit for building data-intensive applications like Repo List.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/react-router" target="_blank" rel="noopener noreferrer"><b>react-router</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/react-router" target="_blank" rel="noopener noreferrer"><b>react-router</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/nextjs_typeorm_typescript_crud" target="_blank" rel="noopener noreferrer"><b>nextjs_typeorm_typescript_crud</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/nextjs_typeorm_typescript_crud" target="_blank" rel="noopener noreferrer"><b>nextjs_typeorm_typescript_crud</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>TypeScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/My-Projects" target="_blank" rel="noopener noreferrer"><b>My-Projects</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/My-Projects" target="_blank" rel="noopener noreferrer"><b>My-Projects</b></a><br/><sub>GitHub repository · Private</sub></td>
       <td>Not specified</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/FormalProof-Labs" target="_blank" rel="noopener noreferrer"><b>FormalProof-Labs</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/FormalProof-Labs" target="_blank" rel="noopener noreferrer"><b>FormalProof-Labs</b></a><br/><sub>GitHub repository · Private · Enterprise list</sub></td>
       <td>JavaScript</td>
       <td>A cloud platform for automated formal verification of mathematical proofs. This will include all files, code, and configurations needed.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/vue-laravel-mysql-crudtask" target="_blank" rel="noopener noreferrer"><b>vue-laravel-mysql-crudtask</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/vue-laravel-mysql-crudtask" target="_blank" rel="noopener noreferrer"><b>vue-laravel-mysql-crudtask</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>PHP</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/taskMgr-React-Typescript" target="_blank" rel="noopener noreferrer"><b>taskMgr-React-Typescript</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/taskMgr-React-Typescript" target="_blank" rel="noopener noreferrer"><b>taskMgr-React-Typescript</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>TypeScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/llm-doc-chat" target="_blank" rel="noopener noreferrer"><b>llm-doc-chat</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/llm-doc-chat" target="_blank" rel="noopener noreferrer"><b>llm-doc-chat</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://insmgr.netlify.app/" target="_blank" rel="noopener noreferrer"><b>insurancemanagement</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://insmgr.netlify.app/" target="_blank" rel="noopener noreferrer"><b>insurancemanagement</b></a><br/><sub>Live demo · Public</sub></td>
       <td>EJS</td>
       <td>Insurance Management System || Python Django, https://testins.onrender.com/</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/Quantum-AI" target="_blank" rel="noopener noreferrer"><b>Quantum-AI</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/Quantum-AI" target="_blank" rel="noopener noreferrer"><b>Quantum-AI</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>An advanced, quantum-themed AI research interface with high-fidelity interactions and generative intelligence.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/shop" target="_blank" rel="noopener noreferrer"><b>shop</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/shop" target="_blank" rel="noopener noreferrer"><b>shop</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/frontend" target="_blank" rel="noopener noreferrer"><b>frontend</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/frontend" target="_blank" rel="noopener noreferrer"><b>frontend</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>TypeScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://vikram-software.onrender.com/" target="_blank" rel="noopener noreferrer"><b>vikram-software-solutions</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://vikram-software.onrender.com/" target="_blank" rel="noopener noreferrer"><b>vikram-software-solutions</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>JavaScript</td>
       <td>Role-based enterprise portal for managing projects, users, and client services efficiently</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/laravel-livewire-product" target="_blank" rel="noopener noreferrer"><b>laravel-livewire-product</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/laravel-livewire-product" target="_blank" rel="noopener noreferrer"><b>laravel-livewire-product</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>PHP</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/React-Todo-Localstorage" target="_blank" rel="noopener noreferrer"><b>React-Todo-Localstorage</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/React-Todo-Localstorage" target="_blank" rel="noopener noreferrer"><b>React-Todo-Localstorage</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/auth-server" target="_blank" rel="noopener noreferrer"><b>auth-server</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/auth-server" target="_blank" rel="noopener noreferrer"><b>auth-server</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://alok-srivastava.netlify.app/" target="_blank" rel="noopener noreferrer"><b>Dynamic-Portfolio</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://alok-srivastava.netlify.app/" target="_blank" rel="noopener noreferrer"><b>Dynamic-Portfolio</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>JavaScript</td>
       <td>dynamic portfolio web application using the REHALT framework, CrewAI, and OpenRouter with strict JSON Schema validation.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/WeatherForecast" target="_blank" rel="noopener noreferrer"><b>WeatherForecast</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/WeatherForecast" target="_blank" rel="noopener noreferrer"><b>WeatherForecast</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Free Future Weather forecast upto 5 days and Past weather info for last 7 days. Using Chart.js for displaying graphs.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/full-stack-blog-react-node-mongodb-firebase" target="_blank" rel="noopener noreferrer"><b>full-stack-blog-react-node-mongodb-firebase</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/full-stack-blog-react-node-mongodb-firebase" target="_blank" rel="noopener noreferrer"><b>full-stack-blog-react-node-mongodb-firebase</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/calculator" target="_blank" rel="noopener noreferrer"><b>calculator</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/calculator" target="_blank" rel="noopener noreferrer"><b>calculator</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>JavaScript</td>
       <td>Reactjs Based Calculator</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/shortanyurl" target="_blank" rel="noopener noreferrer"><b>shortanyurl</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/shortanyurl" target="_blank" rel="noopener noreferrer"><b>shortanyurl</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/medicines" target="_blank" rel="noopener noreferrer"><b>medicines</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/medicines" target="_blank" rel="noopener noreferrer"><b>medicines</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/ssr" target="_blank" rel="noopener noreferrer"><b>ssr</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/ssr" target="_blank" rel="noopener noreferrer"><b>ssr</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>server side rendering with skills like reactjs, nextjs, expressjs, redux without using create-next-app </td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/authtoken" target="_blank" rel="noopener noreferrer"><b>authtoken</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/authtoken" target="_blank" rel="noopener noreferrer"><b>authtoken</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>Token based User Authentication Management from Scratch with Gmail verification, Gmail Auth features included</td>
     </tr>
     <tr>
-      <td><a href="https://staskma.streamlit.app/" target="_blank" rel="noopener noreferrer"><b>smart-task-manager</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://staskma.streamlit.app/" target="_blank" rel="noopener noreferrer"><b>smart-task-manager</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>Python</td>
       <td>An AI-powered task assistant using Streamlit and Gemma, featuring automated analysis, persistent history, and real-time productivity metrics tracking</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/battle-blocks-arena" target="_blank" rel="noopener noreferrer"><b>battle-blocks-arena</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/battle-blocks-arena" target="_blank" rel="noopener noreferrer"><b>battle-blocks-arena</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>HTML</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://election-assistant-h897.onrender.com/" target="_blank" rel="noopener noreferrer"><b>Election-Assistant</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://election-assistant-h897.onrender.com/" target="_blank" rel="noopener noreferrer"><b>Election-Assistant</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>Python</td>
       <td> AI-powered Election Assistant that helps users understand the election process, timelines, and steps in an interactive way.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/Ludo-royale" target="_blank" rel="noopener noreferrer"><b>Ludo-royale</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/Ludo-royale" target="_blank" rel="noopener noreferrer"><b>Ludo-royale</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>Python</td>
       <td>real-time multiplayer, offline play, and AI opponents</td>
     </tr>
     <tr>
-      <td><a href="https://compops.onrender.com/" target="_blank" rel="noopener noreferrer"><b>compops</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://compops.onrender.com/" target="_blank" rel="noopener noreferrer"><b>compops</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>Python</td>
       <td>This complete platform solves the software supply chain crisis by automatically detecting vulnerabilities, analyzing if they&#x27;re actually reachable, and creating pull requests to fix them - all at zero cost using free tiers and open-source tools</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/cricket-ai" target="_blank" rel="noopener noreferrer"><b>cricket-ai</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/cricket-ai" target="_blank" rel="noopener noreferrer"><b>cricket-ai</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>JavaScript</td>
       <td>Cricket Manager &amp; Simulator using CrewAI, OpenRouter free models, and Agentic AI. The project uses FastAPI for the backend, a simple HTML/JS frontend, and follows SOLID principles with appropriate design patterns.</td>
     </tr>
     <tr>
-      <td><a href="https://testins.netlify.app/" target="_blank" rel="noopener noreferrer"><b>insurance-claims-seleniumtest</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://testins.netlify.app/" target="_blank" rel="noopener noreferrer"><b>insurance-claims-seleniumtest</b></a><br/><sub>Live demo · Public</sub></td>
       <td>Java</td>
       <td>Full-stack insurance claims workflow portal built with Spring Boot, PostgreSQL, React, REST APIs, and Material UI.</td>
     </tr>
     <tr>
-      <td><a href="https://1clickjob.netlify.app/" target="_blank" rel="noopener noreferrer"><b>AutoApply-HITL-Engine</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://1clickjob.netlify.app/" target="_blank" rel="noopener noreferrer"><b>AutoApply-HITL-Engine</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Production-grade, zero-cost Human-in-the-Loop (HITL) job application engine with multi-country ATS resume generation, Telegram/Discord alerts, AI voice mock interviews, automated scheduling, and skill gap analytics. </td>
     </tr>
     <tr>
-      <td><a href="https://gamebotai.netlify.app/" target="_blank" rel="noopener noreferrer"><b>Gamebot.ai</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://gamebotai.netlify.app/" target="_blank" rel="noopener noreferrer"><b>Gamebot.ai</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Cross-platform Game with standard rules, local &amp; online multiplayer, ELO ratings, adaptive AI bots, camera gesture controls, and personalized Gemini game analysis.</td>
     </tr>
     <tr>
-      <td><a href="https://examcoach.netlify.app/" target="_blank" rel="noopener noreferrer"><b>StudyOS-AI---Adaptive-Multilingual-Exam-Coach</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://examcoach.netlify.app/" target="_blank" rel="noopener noreferrer"><b>StudyOS-AI---Adaptive-Multilingual-Exam-Coach</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>AI-powered adaptive learning, spaced repetition, multilingual concept mastery, and exam readiness platform for CBSE, ICSE, UP Board, JEE, and NEET.</td>
     </tr>
     <tr>
-      <td><a href="https://omniserve.ai.studio/" target="_blank" rel="noopener noreferrer"><b>OmniServe-AI</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://omniserve.ai.studio/" target="_blank" rel="noopener noreferrer"><b>OmniServe-AI</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Multi-tenant SaaS platform for field service management, inventory, CRM, and worker dispatch with strict tenant data isolation.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/workingtask" target="_blank" rel="noopener noreferrer"><b>workingtask</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/workingtask" target="_blank" rel="noopener noreferrer"><b>workingtask</b></a><br/><sub>GitHub repository · Private · Enterprise list</sub></td>
       <td>Not specified</td>
       <td>all task noted here</td>
     </tr>
     <tr>
-      <td><a href="https://daysyncbot.netlify.app" target="_blank" rel="noopener noreferrer"><b>DailySync</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://daysyncbot.netlify.app" target="_blank" rel="noopener noreferrer"><b>DailySync</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>Personal productivity agent for business operations—checking sales, tracking inventory, automating daily workflows with PromptGuard defense, server-side cart validation, RAG cosine search, telemetry, and rate limiting deployed on Cloud Run.</td>
     </tr>
     <tr>
-      <td><a href="https://coffeeradar.netlify.app/" target="_blank" rel="noopener noreferrer"><b>CoffeeRadar-</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://coffeeradar.netlify.app/" target="_blank" rel="noopener noreferrer"><b>CoffeeRadar-</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>TypeScript</td>
       <td>A data-driven expansion agent for a coffee shop going national — using Gemini, BigQuery MCP Server, public bike-route datasets, enterprise defense-in-depth security, and real-time siting analytics.</td>
     </tr>
     <tr>
-      <td><a href="https://multiplexathome.netlify.app/" target="_blank" rel="noopener noreferrer"><b>Digital-Multiplex</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://multiplexathome.netlify.app/" target="_blank" rel="noopener noreferrer"><b>Digital-Multiplex</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>JavaScript</td>
       <td>Digital Multiplex Movie Theatre Multi Agent System </td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/Stadium-AI" target="_blank" rel="noopener noreferrer"><b>Stadium-AI</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/Stadium-AI" target="_blank" rel="noopener noreferrer"><b>Stadium-AI</b></a><br/><sub>GitHub repository · Private · Enterprise list</sub></td>
       <td>HTML</td>
       <td>Complete AI-Powered Stadium Operations &amp; Fan Experience Platform for FIFA World Cup 2026</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/JavascriptInterview" target="_blank" rel="noopener noreferrer"><b>JavascriptInterview</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/JavascriptInterview" target="_blank" rel="noopener noreferrer"><b>JavascriptInterview</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/Vidhi-ai" target="_blank" rel="noopener noreferrer"><b>Vidhi-ai</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/Vidhi-ai" target="_blank" rel="noopener noreferrer"><b>Vidhi-ai</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>Not specified</td>
       <td>full-stack AI-powered matrimonial platform that blends agentic AI automation, strict verification workflows, and intelligent matchmaking pipelines. </td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/care-ai" target="_blank" rel="noopener noreferrer"><b>care-ai</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/care-ai" target="_blank" rel="noopener noreferrer"><b>care-ai</b></a><br/><sub>GitHub repository · Private · Enterprise list</sub></td>
       <td>Python</td>
       <td>AI-Powered Smartphone-as-a-Robotic Care</td>
     </tr>
     <tr>
-      <td><a href="https://carbon-footprint-assistant-b19u.onrender.com" target="_blank" rel="noopener noreferrer"><b>Carbon-Footprint-Assistant</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://carbon-footprint-assistant-b19u.onrender.com" target="_blank" rel="noopener noreferrer"><b>Carbon-Footprint-Assistant</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>Python</td>
       <td>AI-powered Carbon Footprint Assistant that helps individuals understand, track, and reduce their carbon footprint through personalized insights.</td>
     </tr>
     <tr>
-      <td><a href="https://customer-support-agent-jv06.onrender.com" target="_blank" rel="noopener noreferrer"><b>Customer-Support-Agent</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://customer-support-agent-jv06.onrender.com" target="_blank" rel="noopener noreferrer"><b>Customer-Support-Agent</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>Python</td>
       <td>Multi-Agent Customer Support Automation system using CrewAI and OpenRouter</td>
     </tr>
     <tr>
-      <td><a href="https://intellecta-861u.onrender.com/" target="_blank" rel="noopener noreferrer"><b>Intellecta</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://intellecta-861u.onrender.com/" target="_blank" rel="noopener noreferrer"><b>Intellecta</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>Python</td>
       <td>Decision Intelligence Platform using CrewAI with OpenRouter multi-model support. This platform helps communities analyze data, generate insights, and make better decisions.</td>
     </tr>
     <tr>
-      <td><a href="https://project-brain-aloo.onrender.com" target="_blank" rel="noopener noreferrer"><b>Project-Brain</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://project-brain-aloo.onrender.com" target="_blank" rel="noopener noreferrer"><b>Project-Brain</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>Python</td>
       <td>Automated Project Planning, Estimation, and Allocation System</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/cloud-infrastructure-study" target="_blank" rel="noopener noreferrer"><b>cloud-infrastructure-study</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/cloud-infrastructure-study" target="_blank" rel="noopener noreferrer"><b>cloud-infrastructure-study</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://blogai-u00g.onrender.com" target="_blank" rel="noopener noreferrer"><b>BlogAI</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://blogai-u00g.onrender.com" target="_blank" rel="noopener noreferrer"><b>BlogAI</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>Python</td>
       <td>Multi-Agent AI Article Generator using CrewAI Framework</td>
     </tr>
     <tr>
-      <td><a href="https://contract-scout--alokinfo30.replit.app/" target="_blank" rel="noopener noreferrer"><b>TenderAI</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://contract-scout--alokinfo30.replit.app/" target="_blank" rel="noopener noreferrer"><b>TenderAI</b></a><br/><sub>Live demo · Public</sub></td>
       <td>Not specified</td>
       <td>AI Tender &amp; Government Contract Alert Platform</td>
     </tr>
     <tr>
-      <td><a href="https://prep-ai--ALOKSRIVASTAVA.replit.app" target="_blank" rel="noopener noreferrer"><b>PrepAI</b></a><br/><sub>Live demo</sub></td>
+      <td><a href="https://prep-ai--ALOKSRIVASTAVA.replit.app" target="_blank" rel="noopener noreferrer"><b>PrepAI</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
       <td>Not specified</td>
       <td>AI based Interview Preparation Platform</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/datacom-kudos-system" target="_blank" rel="noopener noreferrer"><b>datacom-kudos-system</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/datacom-kudos-system" target="_blank" rel="noopener noreferrer"><b>datacom-kudos-system</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>Python</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/SkillSync" target="_blank" rel="noopener noreferrer"><b>SkillSync</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/SkillSync" target="_blank" rel="noopener noreferrer"><b>SkillSync</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>Python</td>
       <td>A wizard tool to update resume quickly &amp; smartly using inbuilt ai</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/Ludo-Infinity" target="_blank" rel="noopener noreferrer"><b>Ludo-Infinity</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/Ludo-Infinity" target="_blank" rel="noopener noreferrer"><b>Ludo-Infinity</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>Not specified</td>
       <td>fully functional Mixed Reality Ludo using only a mobile camera – free, cross‑platform, and built on open web standards.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/Backpack_design_system" target="_blank" rel="noopener noreferrer"><b>Backpack_design_system</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/Backpack_design_system" target="_blank" rel="noopener noreferrer"><b>Backpack_design_system</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>Not specified</td>
       <td>to utilize the Backpack library for web application development.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/ETL-Extract-Transform-Load-" target="_blank" rel="noopener noreferrer"><b>ETL-Extract-Transform-Load-</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/ETL-Extract-Transform-Load-" target="_blank" rel="noopener noreferrer"><b>ETL-Extract-Transform-Load-</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>Not specified</td>
       <td>To synchronize data from multiple CSV files into an SQLite database, to extract and manipulate data from multiple spreadsheets in Python</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/Normalized_Relational_Database_Schema" target="_blank" rel="noopener noreferrer"><b>Normalized_Relational_Database_Schema</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/Normalized_Relational_Database_Schema" target="_blank" rel="noopener noreferrer"><b>Normalized_Relational_Database_Schema</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>Not specified</td>
       <td>To represent different entities and their relationships in an Entity Relationship Diagram (ERD)</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/UML_class_diagram_design" target="_blank" rel="noopener noreferrer"><b>UML_class_diagram_design</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/UML_class_diagram_design" target="_blank" rel="noopener noreferrer"><b>UML_class_diagram_design</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>Not specified</td>
       <td>for a dynamically reconfigurable data processor</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/Software-Development-Proposal" target="_blank" rel="noopener noreferrer"><b>Software-Development-Proposal</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/Software-Development-Proposal" target="_blank" rel="noopener noreferrer"><b>Software-Development-Proposal</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>Not specified</td>
       <td>For Daikibo’s Telemetry Live Dashboard</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/job-resume-matcher" target="_blank" rel="noopener noreferrer"><b>job-resume-matcher</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/job-resume-matcher" target="_blank" rel="noopener noreferrer"><b>job-resume-matcher</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/OpenRole" target="_blank" rel="noopener noreferrer"><b>OpenRole</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/OpenRole" target="_blank" rel="noopener noreferrer"><b>OpenRole</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>Not specified</td>
       <td>Built a fully automated, free job discovery system that aggregates daily job listings, filters them by skills, prevents duplicates, and prepares role-specific application drafts</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/EduAble" target="_blank" rel="noopener noreferrer"><b>EduAble</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/EduAble" target="_blank" rel="noopener noreferrer"><b>EduAble</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>TypeScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/Full-stack-developer-ALOK-SRIVASTAVA" target="_blank" rel="noopener noreferrer"><b>Full-stack-developer-ALOK-SRIVASTAVA</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/Full-stack-developer-ALOK-SRIVASTAVA" target="_blank" rel="noopener noreferrer"><b>Full-stack-developer-ALOK-SRIVASTAVA</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>Not specified</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/pgmates" target="_blank" rel="noopener noreferrer"><b>pgmates</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/pgmates" target="_blank" rel="noopener noreferrer"><b>pgmates</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
       <td>Not specified</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/content-listing-mobile" target="_blank" rel="noopener noreferrer"><b>content-listing-mobile</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/content-listing-mobile" target="_blank" rel="noopener noreferrer"><b>content-listing-mobile</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>Not specified</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/react-image-listing" target="_blank" rel="noopener noreferrer"><b>react-image-listing</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/react-image-listing" target="_blank" rel="noopener noreferrer"><b>react-image-listing</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>Not specified</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/fbdataanalytic" target="_blank" rel="noopener noreferrer"><b>fbdataanalytic</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/fbdataanalytic" target="_blank" rel="noopener noreferrer"><b>fbdataanalytic</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/multipurposewpportfolio" target="_blank" rel="noopener noreferrer"><b>multipurposewpportfolio</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/multipurposewpportfolio" target="_blank" rel="noopener noreferrer"><b>multipurposewpportfolio</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>PHP</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/wpportfolio" target="_blank" rel="noopener noreferrer"><b>wpportfolio</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/wpportfolio" target="_blank" rel="noopener noreferrer"><b>wpportfolio</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>Not specified</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/hospital" target="_blank" rel="noopener noreferrer"><b>hospital</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/hospital" target="_blank" rel="noopener noreferrer"><b>hospital</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>Go</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/testwork" target="_blank" rel="noopener noreferrer"><b>testwork</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/testwork" target="_blank" rel="noopener noreferrer"><b>testwork</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>Go</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/golangcrud" target="_blank" rel="noopener noreferrer"><b>golangcrud</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/golangcrud" target="_blank" rel="noopener noreferrer"><b>golangcrud</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>Not specified</td>
       <td>basic crud work</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/alokinfo30-" target="_blank" rel="noopener noreferrer"><b>alokinfo30-</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/alokinfo30-" target="_blank" rel="noopener noreferrer"><b>alokinfo30-</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>Not specified</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/instaclone" target="_blank" rel="noopener noreferrer"><b>instaclone</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/instaclone" target="_blank" rel="noopener noreferrer"><b>instaclone</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>HTML</td>
       <td>#InstagramClone pure HTML, CSS, and JavaScript</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/reactjsPortfolio" target="_blank" rel="noopener noreferrer"><b>reactjsPortfolio</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/reactjsPortfolio" target="_blank" rel="noopener noreferrer"><b>reactjsPortfolio</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>Not specified</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/test" target="_blank" rel="noopener noreferrer"><b>test</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/test" target="_blank" rel="noopener noreferrer"><b>test</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>Not specified</td>
       <td>interview practical test</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/edainfront" target="_blank" rel="noopener noreferrer"><b>edainfront</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/edainfront" target="_blank" rel="noopener noreferrer"><b>edainfront</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>PHP</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/portfolio" target="_blank" rel="noopener noreferrer"><b>portfolio</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/portfolio" target="_blank" rel="noopener noreferrer"><b>portfolio</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>HTML</td>
       <td>View the project repository for implementation details.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/alokinfo30/WeatherForecastSystem" target="_blank" rel="noopener noreferrer"><b>WeatherForecastSystem</b></a><br/><sub>GitHub repository</sub></td>
+      <td><a href="https://github.com/alokinfo30/WeatherForecastSystem" target="_blank" rel="noopener noreferrer"><b>WeatherForecastSystem</b></a><br/><sub>GitHub repository · Public</sub></td>
       <td>JavaScript</td>
       <td>View the project repository for implementation details.</td>
     </tr>

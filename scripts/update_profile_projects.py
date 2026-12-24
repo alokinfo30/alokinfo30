@@ -59,7 +59,13 @@ def fetch_repositories():
     for repository in repositories:
         repository_url = repository.get("html_url")
         if repository_url:
-            repositories_by_url.setdefault(repository_url.lower(), repository)
+            key = repository_url.lower()
+            existing = repositories_by_url.get(key)
+            if existing is None:
+                repositories_by_url[key] = repository
+            elif repository.get("enterprise_list"):
+                existing["enterprise_list"] = True
+                existing["private"] = repository.get("private", existing.get("private", False))
         else:
             repositories_without_url.append(repository)
     return list(repositories_by_url.values()) + repositories_without_url
@@ -95,6 +101,7 @@ def load_enterprise_repositories():
                 "updated_at": project.get("updatedAt"),
                 "pushed_at": project.get("updatedAt"),
                 "private": project.get("visibility") == "private",
+                "enterprise_list": True,
             }
         )
     return repositories
@@ -143,10 +150,12 @@ def render_projects(repositories):
             project_url = html.escape(project.get("html_url") or f"https://github.com/alokinfo30/{project.get('name', '')}", quote=True)
             link_label = "GitHub repository"
         language = html.escape(project.get("language") or "Not specified")
+        visibility = "Private" if project.get("private") else "Public"
+        membership = " · Enterprise list" if project.get("enterprise_list") else ""
         description = html.escape(project.get("description") or ("Explore this live demo." if has_live_demo(project) else "View the project repository for implementation details."))
         rows.append(
             "    <tr>\n"
-            f'      <td><a href="{project_url}" target="_blank" rel="noopener noreferrer"><b>{name}</b></a><br/><sub>{link_label}</sub></td>\n'
+            f'      <td><a href="{project_url}" target="_blank" rel="noopener noreferrer"><b>{name}</b></a><br/><sub>{link_label} · {visibility}{membership}</sub></td>\n'
             f"      <td>{language}</td>\n"
             f"      <td>{description}</td>\n"
             "    </tr>"

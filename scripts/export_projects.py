@@ -27,6 +27,8 @@ def export_projects():
                 "topics": repository.get("topics") or [],
                 "stargazers_count": repository.get("stargazers_count", 0),
                 "updated_at": repository.get("updated_at"),
+                "visibility": "private" if repository.get("private") else "public",
+                "enterprise_list": repository.get("enterprise_list", False),
             },
         )
 

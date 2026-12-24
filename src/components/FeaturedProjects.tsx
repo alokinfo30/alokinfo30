@@ -11,6 +11,8 @@ interface GitHubRepository {
   topics: string[];
   stargazers_count: number;
   updated_at: string;
+  visibility: 'public' | 'private';
+  enterprise_list: boolean;
 }
 
 const PROJECTS_PER_PAGE = 10;
@@ -114,6 +116,17 @@ export const FeaturedProjects: React.FC = () => {
                   <span className="inline-flex items-center gap-1 text-xs font-mono text-pink-400">
                     {linkLabel} <ExternalLink className="w-3.5 h-3.5" />
                   </span>
+                </div>
+
+                <div className="flex flex-wrap gap-1.5 mb-3">
+                  <span className="px-2.5 py-0.5 rounded-md text-xs font-mono font-medium bg-slate-800/90 text-slate-300 border border-slate-700">
+                    {project.visibility === 'private' ? 'Private repository' : 'Public repository'}
+                  </span>
+                  {project.enterprise_list && (
+                    <span className="px-2.5 py-0.5 rounded-md text-xs font-mono font-medium bg-purple-500/10 text-purple-300 border border-purple-500/30">
+                      Enterprise list
+                    </span>
+                  )}
                 </div>
 
                 <p className="text-sm text-slate-300 leading-relaxed mb-4">
