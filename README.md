@@ -113,95 +113,102 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
 
 ## My Engineering Creations & AI Platforms
 
+<!-- START: dynamic-project-demos -->
 <table width="100%">
   <thead>
-    <tr>
-      <th align="left" width="22%">Project</th>
-      <th align="left" width="38%">Tech Stack</th>
-      <th align="left" width="40%">Description</th>
-    </tr>
+    <tr><th align="left">Project demo</th><th align="left">Language</th><th align="left">Description</th></tr>
   </thead>
   <tbody>
     <tr>
-      <td>
-        <a href="https://github.com/alokinfo30/Gamebot.ai">
-          <b>Gamebot.ai</b>
-        </a>
-      </td>
-      <td>
-        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Gemini_AI-8E44AD?style=flat-square&logo=google&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PWA-4CAF50?style=flat-square&logo=pwa&logoColor=white"/>
-      </td>
-      <td>
-        Cross-platform 16-game suite featuring Ludo, Chess, Poker, Rummy with live spectator mode, ELO rankings, and Gemini analysis.
-      </td>
+      <td><a href="https://christmas-wishes-card.netlify.app" target="_blank" rel="noopener noreferrer"><b>Noel-Atelier-Interactive-Christmas-Greeting-Cards</b></a></td>
+      <td>TypeScript</td>
+      <td>Craft, animate, and share bespoke luxury Christmas greeting cards with live calligraphy, falling snow, twinkling lights, and festive chimes.</td>
     </tr>
     <tr>
-      <td>
-        <a href="https://github.com/alokinfo30/compops">
-          <b>compops</b>
-        </a>
-      </td>
-      <td>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Security-E53935?style=flat-square&logo=securityscorecard&logoColor=white"/>
-        <img src="https://img.shields.io/badge/AI_Agents-00897B?style=flat-square"/>
-      </td>
-      <td>
-        Software supply-chain security platform focused on vulnerability reachability analysis and automated remediation.
-      </td>
+      <td><a href="https://coding-task-factory.onrender.com/" target="_blank" rel="noopener noreferrer"><b>coding-task-factory</b></a></td>
+      <td>TypeScript</td>
+      <td>An AI-powered framework for generating structured software development tasks, reference implementations, automated tests, and validation reports from existing codebases.</td>
     </tr>
     <tr>
-      <td>
-        <a href="https://github.com/alokinfo30/OmniServe-AI">
-          <b>OmniServe-AI</b>
-        </a>
-      </td>
-      <td>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/SaaS-6366F1?style=flat-square"/>
-      </td>
-      <td>
-        Multi-tenant enterprise SaaS platform for field-service management, dynamic inventory tracking, CRM, and automated dispatch.
-      </td>
+      <td><a href="https://ytg3q7.csb.app/#/" target="_blank" rel="noopener noreferrer"><b>cinema-finder</b></a></td>
+      <td>JavaScript</td>
+      <td>Created with CodeSandbox</td>
     </tr>
     <tr>
-      <td>
-        <a href="https://github.com/alokinfo30/StudyOS-AI---Adaptive-Multilingual-Exam-Coach">
-          <b>StudyOS-AI</b>
-        </a>
-      </td>
-      <td>
-        <img src="https://img.shields.io/badge/AI_Coach-9333EA?style=flat-square"/>
-        <img src="https://img.shields.io/badge/RAG-2563EB?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
-      </td>
-      <td>
-        Adaptive multilingual learning system with spaced repetition algorithms and AI-powered personalized exam preparation.
-      </td>
+      <td><a href="https://air-quality-assistant.netlify.app/" target="_blank" rel="noopener noreferrer"><b>Air-Quality-Assistant</b></a></td>
+      <td>TypeScript</td>
+      <td>Urban Air Quality Assistant</td>
     </tr>
     <tr>
-      <td>
-        <a href="https://github.com/alokinfo30/alokinfo30">
-          <b>Live Portfolio</b>
-        </a>
-      </td>
-      <td>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
-      </td>
-      <td>
-        Interactive developer portfolio and GitHub profile showcase with dark/light themes, animations, and live widgets.
-      </td>
+      <td><a href="https://bolkhata-live.onrender.com/" target="_blank" rel="noopener noreferrer"><b>BolKhata-Live</b></a></td>
+      <td>TypeScript</td>
+      <td>Real-time Hinglish voice operations agent for Indian wholesale &amp; kirana counters with live Khata ledger, inventory tracking, and HITL approvals.</td>
+    </tr>
+    <tr>
+      <td><a href="https://planguardai.netlify.app" target="_blank" rel="noopener noreferrer"><b>PlanGuard-AI---Secure-Event-Engineering-Platform</b></a></td>
+      <td>TypeScript</td>
+      <td>Zero-trust, AI-orchestrated event planning architecture with hardened prompt boundaries, mathematical financial modeling, automated milestone timelines, and interactive security test matrix.</td>
+    </tr>
+    <tr>
+      <td><a href="https://coffeegenai.netlify.app/" target="_blank" rel="noopener noreferrer"><b>CoffeeGen-AI</b></a></td>
+      <td>TypeScript</td>
+      <td>Personalized coffee shop AI assistant powered by Google Agent Development Kit (ADK), RAG vector retrieval, and Gemini API on Cloud Run.</td>
+    </tr>
+    <tr>
+      <td><a href="https://goguardai.netlify.app" target="_blank" rel="noopener noreferrer"><b>RiskGuard-AI</b></a></td>
+      <td>TypeScript</td>
+      <td> — Risk, Fraud &amp; Regulatory Intelligence Copilot, Autonomous Risk Scoring, Real-time Fraud Anomaly Detection &amp; Regulatory Compliance Copilot with RAG citation verification, SAR narrative drafting, and human-in-the-loop decision triage.</td>
+    </tr>
+    <tr>
+      <td><a href="https://vikram-software.onrender.com/" target="_blank" rel="noopener noreferrer"><b>vikram-software-solutions</b></a></td>
+      <td>JavaScript</td>
+      <td>Role-based enterprise portal for managing projects, users, and client services efficiently</td>
+    </tr>
+    <tr>
+      <td><a href="https://staskma.streamlit.app/" target="_blank" rel="noopener noreferrer"><b>smart-task-manager</b></a></td>
+      <td>Python</td>
+      <td>An AI-powered task assistant using Streamlit and Gemma, featuring automated analysis, persistent history, and real-time productivity metrics tracking</td>
+    </tr>
+    <tr>
+      <td><a href="https://compops.onrender.com/" target="_blank" rel="noopener noreferrer"><b>compops</b></a></td>
+      <td>Python</td>
+      <td>This complete platform solves the software supply chain crisis by automatically detecting vulnerabilities, analyzing if they&#x27;re actually reachable, and creating pull requests to fix them - all at zero cost using free tiers and open-source tools</td>
+    </tr>
+    <tr>
+      <td><a href="https://omniserve.ai.studio/" target="_blank" rel="noopener noreferrer"><b>OmniServe-AI</b></a></td>
+      <td>TypeScript</td>
+      <td>Multi-tenant SaaS platform for field service management, inventory, CRM, and worker dispatch with strict tenant data isolation.</td>
+    </tr>
+    <tr>
+      <td><a href="https://coffeeradar.netlify.app/" target="_blank" rel="noopener noreferrer"><b>CoffeeRadar-</b></a></td>
+      <td>TypeScript</td>
+      <td>A data-driven expansion agent for a coffee shop going national — using Gemini, BigQuery MCP Server, public bike-route datasets, enterprise defense-in-depth security, and real-time siting analytics.</td>
+    </tr>
+    <tr>
+      <td><a href="https://carbon-footprint-assistant-b19u.onrender.com" target="_blank" rel="noopener noreferrer"><b>Carbon-Footprint-Assistant</b></a></td>
+      <td>Python</td>
+      <td>AI-powered Carbon Footprint Assistant that helps individuals understand, track, and reduce their carbon footprint through personalized insights.</td>
+    </tr>
+    <tr>
+      <td><a href="https://customer-support-agent-jv06.onrender.com" target="_blank" rel="noopener noreferrer"><b>Customer-Support-Agent</b></a></td>
+      <td>Python</td>
+      <td>Multi-Agent Customer Support Automation system using CrewAI and OpenRouter</td>
+    </tr>
+    <tr>
+      <td><a href="https://contract-scout--alokinfo30.replit.app/" target="_blank" rel="noopener noreferrer"><b>TenderAI</b></a></td>
+      <td>Not specified</td>
+      <td>AI Tender &amp; Government Contract Alert Platform</td>
+    </tr>
+    <tr>
+      <td><a href="https://prep-ai--ALOKSRIVASTAVA.replit.app" target="_blank" rel="noopener noreferrer"><b>PrepAI</b></a></td>
+      <td>Not specified</td>
+      <td>AI based Interview Preparation Platform</td>
     </tr>
   </tbody>
 </table>
 
-<br/>
+<p><sub>Updated hourly from public GitHub repositories with a live demo URL.</sub></p>
+<!-- END: dynamic-project-demos -->
 
 ---
 
@@ -229,7 +236,7 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
 
 <br/><br/>
 
-<img src="./assets/images/trophies.png?v=9" width="700"/>
+<img src="https://github-profile-trophy.vercel.app/?username=alokinfo30&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=7" width="95%" alt="Live GitHub profile trophies for alokinfo30"/>
 
 </div>
 

@@ -1,4 +1,4 @@
-import { Project, SkillCategory, SocialLink } from '../types';
+import { SkillCategory, SocialLink } from '../types';
 
 export const PROFILE_INFO = {
   name: 'Alok Srivastava',
@@ -54,7 +54,6 @@ export const SOCIAL_LINKS: SocialLink[] = [
     label: 'Alok Srivastava'
   }
 ];
-
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     id: 'backend',
@@ -118,60 +117,5 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     iconName: 'Users',
     description: 'Agile execution, design systems component libraries, and modular frontend architectures.',
     skills: ['Agile', 'Scrum', 'Sprint Planning', 'Micro-Frontends', 'Storybook']
-  }
-];
-
-export const FEATURED_PROJECTS: Project[] = [
-  {
-    id: 'compops',
-    name: 'compops',
-    repoUrl: 'https://github.com/alokinfo30/compops',
-    stack: ['Python', 'Security', 'AI', 'Vulnerability Reachability', 'Automated Remediation'],
-    description: 'Software supply-chain security platform focused on vulnerability reachability and automated remediation.',
-    highlights: [
-      'AST-level dependency reachability analysis',
-      'Automated pull request patch generation & CI integration',
-      'LLM-assisted context-aware vulnerability prioritization'
-    ],
-    featured: true
-  },
-  {
-    id: 'gamebot-ai',
-    name: 'Gamebot.ai',
-    repoUrl: 'https://github.com/alokinfo30/Gamebot.ai',
-    stack: ['TypeScript', 'AI', 'Gemini API', 'WebSockets', 'Multiplayer ELO'],
-    description: 'Cross-platform game with multiplayer, ELO rating engine, adaptive AI bots and Gemini-powered game analysis.',
-    highlights: [
-      'Real-time WebSocket multiplayer matchmaking with dynamic ELO calculation',
-      'Adaptive AI opponent difficulty scaling',
-      'Post-game strategic commentary generated via Gemini model'
-    ],
-    featured: true
-  },
-  {
-    id: 'omniserve-ai',
-    name: 'OmniServe-AI',
-    repoUrl: 'https://github.com/alokinfo30/OmniServe-AI',
-    stack: ['TypeScript', 'AI', 'SaaS', 'Multi-tenant', 'Field Service'],
-    description: 'Multi-tenant SaaS platform for field-service management, automated inventory, CRM, and AI worker dispatch.',
-    highlights: [
-      'Intelligent dispatch routing minimizing travel latency and operational cost',
-      'Multi-tenant isolated data partitions with role-based access control',
-      'Predictive inventory restock triggers with supplier integration'
-    ],
-    featured: true
-  },
-  {
-    id: 'studyos-ai',
-    name: 'StudyOS-AI',
-    repoUrl: 'https://github.com/alokinfo30/StudyOS-AI---Adaptive-Multilingual-Exam-Coach',
-    stack: ['TypeScript', 'AI', 'Spaced Repetition', 'Multilingual', 'Exam Prep'],
-    description: 'Adaptive multilingual learning platform with spaced repetition algorithms and AI-powered exam preparation coaching.',
-    highlights: [
-      'FSRS / SuperMemo-based memory curve scheduling',
-      'Multilingual question translation and cultural contextualization',
-      'Socratic dialogue tutor for interactive conceptual debugging'
-    ],
-    featured: true
   }
 ];

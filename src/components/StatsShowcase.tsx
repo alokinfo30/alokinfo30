@@ -13,7 +13,6 @@ import {
   CheckCircle2
 } from 'lucide-react';
 import { SnakeGame } from './SnakeGame';
-import trophies from '../../assets/images/trophies.png';
 
 interface StatsShowcaseProps {
   darkMode: boolean;
@@ -52,6 +51,7 @@ const LANGUAGE_COLORS = [
 
 export const StatsShowcase: React.FC<StatsShowcaseProps> = ({ darkMode }) => {
   const [showSnakeGame, setShowSnakeGame] = useState(false);
+  const [trophyImageFailed, setTrophyImageFailed] = useState(false);
   const [stats, setStats] = useState<GitHubStats | null>(null);
   const [statsError, setStatsError] = useState<string | null>(null);
   const [isLoadingStats, setIsLoadingStats] = useState(true);
@@ -223,15 +223,23 @@ export const StatsShowcase: React.FC<StatsShowcaseProps> = ({ darkMode }) => {
                 GitHub Awards & Trophies
               </h3>
             </div>
-            <span className="text-[11px] font-mono text-yellow-400">Top Tier Achievements</span>
+            <span className="text-[11px] font-mono text-yellow-400">Live · @alokinfo30</span>
           </div>
 
           <div className="flex items-center justify-center py-3 overflow-x-auto">
-            <img
-              src={trophies}
-              alt="GitHub trophies"
-              className="w-full max-w-[720px] h-auto object-contain rounded-xl min-w-[500px]"
-            />
+            {trophyImageFailed ? (
+              <p role="alert" className="py-8 text-center text-sm text-rose-400">
+                Live GitHub trophies could not be loaded.
+              </p>
+            ) : (
+              <img
+                src="https://github-profile-trophy.vercel.app/?username=alokinfo30&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=7"
+                alt="Live GitHub profile trophies for alokinfo30"
+                className="w-full max-w-[900px] h-auto object-contain rounded-xl min-w-[500px]"
+                loading="lazy"
+                onError={() => setTrophyImageFailed(true)}
+              />
+            )}
           </div>
         </div>
 
