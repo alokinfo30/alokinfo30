@@ -52,6 +52,8 @@ const LANGUAGE_COLORS = [
 export const StatsShowcase: React.FC<StatsShowcaseProps> = ({ darkMode }) => {
   const [showSnakeGame, setShowSnakeGame] = useState(false);
   const [trophyImageLoaded, setTrophyImageLoaded] = useState(false);
+  const [activityImageLoaded, setActivityImageLoaded] = useState(false);
+  const [activityImageError, setActivityImageError] = useState(false);
   const [stats, setStats] = useState<GitHubStats | null>(null);
   const [statsError, setStatsError] = useState<string | null>(null);
   const [isLoadingStats, setIsLoadingStats] = useState(true);
@@ -247,26 +249,42 @@ export const StatsShowcase: React.FC<StatsShowcaseProps> = ({ darkMode }) => {
         )}
 
         {/* Contribution Activity Graph */}
-        <div className="rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-5 mb-8 shadow-xl">
-          <div className="flex items-center justify-between mb-4 pb-3 border-b border-slate-800/80">
-            <div className="flex items-center gap-2">
-              <Activity className="w-4 h-4 text-pink-400" />
-              <h3 className="text-sm font-bold text-slate-200 uppercase tracking-wider">
-                Contribution Activity Graph
-              </h3>
-            </div>
-            <span className="text-[11px] font-mono text-slate-400">Real-time Cadence</span>
-          </div>
+        <img
+          src="https://github-readme-activity-graph.vercel.app/graph?username=alokinfo30&bg_color=0d1117&color=ff4db8&line=a855f7&point=ffffff&area=true&hide_border=true"
+          alt=""
+          aria-hidden="true"
+          className="hidden"
+          onLoad={() => {
+            setActivityImageLoaded(true);
+            setActivityImageError(false);
+          }}
+          onError={() => {
+            setActivityImageLoaded(false);
+            setActivityImageError(true);
+          }}
+        />
 
-          <div className="flex items-center justify-center py-2 overflow-x-auto bg-[#090d13] rounded-xl p-3 border border-slate-800/60">
-            <img
-              src="https://github-readme-activity-graph.vercel.app/graph?username=alokinfo30&bg_color=0d1117&color=ff4db8&line=a855f7&point=ffffff&area=true&hide_border=true"
-              alt="Alok Srivastava contribution activity graph"
-              className="w-full max-w-[850px] h-auto object-contain rounded-lg min-w-[550px]"
-              loading="lazy"
-            />
+        {!activityImageError && activityImageLoaded && (
+          <div className="rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-5 mb-8 shadow-xl">
+            <div className="flex items-center justify-between mb-4 pb-3 border-b border-slate-800/80">
+              <div className="flex items-center gap-2">
+                <Activity className="w-4 h-4 text-pink-400" />
+                <h3 className="text-sm font-bold text-slate-200 uppercase tracking-wider">
+                  Contribution Activity Graph
+                </h3>
+              </div>
+              <span className="text-[11px] font-mono text-slate-400">Real-time Cadence</span>
+            </div>
+
+            <div className="flex items-center justify-center py-2 overflow-x-auto bg-[#090d13] rounded-xl p-3 border border-slate-800/60">
+              <img
+                src="https://github-readme-activity-graph.vercel.app/graph?username=alokinfo30&bg_color=0d1117&color=ff4db8&line=a855f7&point=ffffff&area=true&hide_border=true"
+                alt="Alok Srivastava contribution activity graph"
+                className="w-full max-w-[850px] h-auto object-contain rounded-lg min-w-[550px]"
+              />
+            </div>
           </div>
-        </div>
+        )}
 
         {/* Contribution Snake Animation & Minigame */}
         <div className="rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-5 shadow-xl">
