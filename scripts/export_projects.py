@@ -14,20 +14,29 @@ def export_projects():
     for repository in fetch_repositories():
         if is_profile_repository(repository):
             continue
-        html_url = repository.get("html_url") or f"https://github.com/alokinfo30/{repository.get('name', '')}"
+        is_private = bool(repository.get("private"))
+        html_url = repository.get("html_url")
+        repository_key = (
+            html_url
+            or repository.get("full_name")
+            or repository.get("name")
+            or ""
+        ).lower()
+        if not repository_key:
+            continue
         projects_by_url.setdefault(
-            html_url.lower(),
+            repository_key,
             {
                 "id": repository.get("id"),
                 "name": repository.get("name") or "Untitled project",
                 "description": repository.get("description"),
                 "homepage": repository["homepage"] if has_live_demo(repository) else None,
-                "html_url": html_url,
+                "html_url": None if is_private else html_url,
                 "language": repository.get("language"),
                 "topics": repository.get("topics") or [],
                 "stargazers_count": repository.get("stargazers_count", 0),
                 "updated_at": repository.get("updated_at"),
-                "visibility": "private" if repository.get("private") else "public",
+                "visibility": "private" if is_private else "public",
                 "enterprise_list": repository.get("enterprise_list", False),
             },
         )

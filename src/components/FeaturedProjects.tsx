@@ -6,7 +6,7 @@ interface GitHubRepository {
   name: string;
   description: string | null;
   homepage: string | null;
-  html_url: string;
+  html_url: string | null;
   language: string | null;
   topics: string[];
   stargazers_count: number;
@@ -85,22 +85,19 @@ export const FeaturedProjects: React.FC = () => {
         {/* Projects Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {visibleProjects.map((project) => {
-            const projectUrl = project.homepage || project.html_url;
-            const linkLabel = project.homepage ? 'Live demo' : 'GitHub repository';
+            const projectUrl = project.homepage || (project.visibility === 'public' ? project.html_url : null);
+            const linkLabel = project.homepage
+              ? 'Live demo'
+              : project.visibility === 'private'
+                ? 'Private repository'
+                : 'GitHub repository';
             const fallbackDescription = project.homepage
               ? 'Explore this live project demo.'
               : 'View this project repository for implementation details.';
 
-            return (
-              <a
-                key={project.id}
-                id={`project-demo-${project.id}`}
-                href={projectUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`Open ${project.name} ${linkLabel.toLowerCase()} in a new tab`}
-                className="rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-6 flex flex-col justify-between hover:border-slate-700 transition-all group shadow-xl relative overflow-hidden"
-              >
+            const cardClassName = 'rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-6 flex flex-col justify-between hover:border-slate-700 transition-all group shadow-xl relative overflow-hidden';
+            const cardContents = (
+              <>
               <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-pink-500/5 to-purple-600/5 rounded-full blur-2xl pointer-events-none" />
 
               <div>
@@ -114,13 +111,13 @@ export const FeaturedProjects: React.FC = () => {
                     </h3>
                   </div>
                   <span className="inline-flex items-center gap-1 text-xs font-mono text-pink-400">
-                    {linkLabel} <ExternalLink className="w-3.5 h-3.5" />
+                    {linkLabel} {projectUrl && <ExternalLink className="w-3.5 h-3.5" />}
                   </span>
                 </div>
 
                 <div className="flex flex-wrap gap-1.5 mb-3">
                   <span className="px-2.5 py-0.5 rounded-md text-xs font-mono font-medium bg-slate-800/90 text-slate-300 border border-slate-700">
-                    {project.visibility === 'private' ? 'Private repository' : 'Public repository'}
+                    {project.visibility === 'private' ? 'Private' : 'Public'}
                   </span>
                   {project.enterprise_list && (
                     <span className="px-2.5 py-0.5 rounded-md text-xs font-mono font-medium bg-purple-500/10 text-purple-300 border border-purple-500/30">
@@ -150,10 +147,36 @@ export const FeaturedProjects: React.FC = () => {
                   {project.stargazers_count.toLocaleString()} GitHub stars
                 </span>
                 <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-300 group-hover:text-pink-400 transition-colors">
-                  {project.homepage ? 'Open demo' : 'View repository'} <ArrowUpRight className="w-3.5 h-3.5" />
+                  {project.homepage
+                    ? 'Open demo'
+                    : project.visibility === 'private'
+                      ? 'Source repository private'
+                      : 'View repository'}
+                  {projectUrl && <ArrowUpRight className="w-3.5 h-3.5" />}
                 </span>
               </div>
+              </>
+            );
+            return projectUrl ? (
+              <a
+                key={project.id}
+                id={`project-demo-${project.id}`}
+                href={projectUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Open ${project.name} ${linkLabel.toLowerCase()} in a new tab`}
+                className={cardClassName}
+              >
+                {cardContents}
               </a>
+            ) : (
+              <article
+                key={project.id}
+                id={`project-demo-${project.id}`}
+                className={cardClassName}
+              >
+                {cardContents}
+              </article>
             );
           })}
         </div>
