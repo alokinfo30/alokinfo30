@@ -435,7 +435,6 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
 <p><sub>Updated hourly from the curated Enterprise list. Private repository source links are hidden; public repositories without a demo URL link to GitHub.</sub></p>
 <!-- END: dynamic-project-demos -->
 
-<p><sub>To include private repositories, configure the <code>ENTERPRISE_PROJECTS_TOKEN</code> repository secret with a token that can read the account's GitHub lists and repository metadata. Private repository names, descriptions, languages, stars, configured demo URLs, and GitHub repository links will then be displayed publicly.</sub></p>
 
 ---
 
