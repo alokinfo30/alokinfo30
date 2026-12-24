@@ -257,7 +257,7 @@ def render_projects(repositories):
         return "<p>No GitHub projects are currently listed.</p>"
 
     rows = []
-    for project in projects[:10]:
+    for project in projects:
         name = html.escape(project.get("name") or "Untitled project")
         if has_live_demo(project):
             project_url = html.escape(project["homepage"], quote=True)
@@ -296,7 +296,6 @@ def render_projects(repositories):
         "  <tbody>\n"
         + "\n".join(rows)
         + "\n  </tbody>\n</table>\n\n"
-        f'<p><sub>Showing the 10 most recently updated projects. <a href="https://alokinfo30.github.io/alokinfo30/#projects">Browse all {len(projects)} projects with pagination</a>.</sub></p>\n\n'
         "<p><sub>Updated every 5 minutes from the curated Enterprise list. Private repository source links are hidden; public repositories without a demo URL link to GitHub.</sub></p>"
     )
 
