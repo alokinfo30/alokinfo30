@@ -207,8 +207,10 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
   </tbody>
 </table>
 
-<p><sub>Updated hourly from public GitHub repositories with a live demo URL.</sub></p>
+<p><sub>Updated hourly from GitHub repositories with a live demo URL.</sub></p>
 <!-- END: dynamic-project-demos -->
+
+<p><sub>To include private repositories, configure the <code>ENTERPRISE_PROJECTS_TOKEN</code> repository secret with a fine-grained token that has read-only Metadata access to the selected repositories. Project names, descriptions, languages, stars, and configured demo URLs from private repositories will then be displayed publicly.</sub></p>
 
 ---
 

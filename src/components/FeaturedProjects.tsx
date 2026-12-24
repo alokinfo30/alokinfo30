@@ -1,52 +1,35 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowUpRight, ExternalLink, Sparkles } from 'lucide-react';
 
 interface GitHubRepository {
   id: number;
   name: string;
   description: string | null;
-  homepage: string | null;
+  homepage: string;
   language: string | null;
   topics: string[];
   stargazers_count: number;
   updated_at: string;
-  fork: boolean;
-  archived: boolean;
 }
 
-type LiveProject = GitHubRepository & { homepage: string };
-
-const isWebDemo = (homepage: string | null): homepage is string => {
-  if (!homepage) return false;
-  try {
-    const url = new URL(homepage);
-    return url.protocol === 'https:' || url.protocol === 'http:';
-  } catch {
-    return false;
-  }
-};
-
-const hasLiveDemo = (repo: GitHubRepository): repo is LiveProject =>
-  !repo.fork && !repo.archived && isWebDemo(repo.homepage);
+const PROJECTS_PER_PAGE = 10;
 
 export const FeaturedProjects: React.FC = () => {
-  const [projects, setProjects] = useState<LiveProject[]>([]);
+  const [projects, setProjects] = useState<GitHubRepository[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [currentPage, setCurrentPage] = useState(1);
 
   useEffect(() => {
     const controller = new AbortController();
 
     const loadProjects = async () => {
       try {
-        const response = await fetch(
-          'https://api.github.com/users/alokinfo30/repos?per_page=100&sort=updated',
-          { signal: controller.signal },
-        );
-        if (!response.ok) throw new Error(`GitHub repository request failed (${response.status})`);
+        const response = await fetch(`${import.meta.env.BASE_URL}projects.json?t=${Date.now()}`, { signal: controller.signal });
+        if (!response.ok) throw new Error(`Live project data request failed (${response.status})`);
 
         const repositories: GitHubRepository[] = await response.json();
-        setProjects(repositories.filter(hasLiveDemo));
+        setProjects(repositories);
         setError(null);
       } catch (loadError) {
         if (loadError instanceof Error && loadError.name === 'AbortError') return;
@@ -57,13 +40,23 @@ export const FeaturedProjects: React.FC = () => {
     };
 
     void loadProjects();
-    const refreshInterval = window.setInterval(() => void loadProjects(), 5 * 60 * 1000);
+    const refreshInterval = window.setInterval(() => void loadProjects(), 60 * 60 * 1000);
 
     return () => {
       controller.abort();
       window.clearInterval(refreshInterval);
     };
   }, []);
+
+  const pageCount = Math.ceil(projects.length / PROJECTS_PER_PAGE);
+  const visibleProjects = useMemo(
+    () => projects.slice((currentPage - 1) * PROJECTS_PER_PAGE, currentPage * PROJECTS_PER_PAGE),
+    [currentPage, projects],
+  );
+
+  useEffect(() => {
+    setCurrentPage((page) => Math.min(page, Math.max(pageCount, 1)));
+  }, [pageCount]);
 
   return (
     <section id="projects" className="py-12 border-t border-slate-800/60">
@@ -78,7 +71,7 @@ export const FeaturedProjects: React.FC = () => {
             <div>
               <h2 className="text-2xl font-bold tracking-tight text-white">Featured Projects</h2>
               <p className="text-xs sm:text-sm text-slate-400">
-                Public projects with live demos · refreshed from GitHub every 5 minutes
+                Enterprise projects with live demos · refreshed hourly
               </p>
             </div>
           </div>
@@ -88,7 +81,7 @@ export const FeaturedProjects: React.FC = () => {
 
         {/* Projects Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {projects.map((project) => (
+          {visibleProjects.map((project) => (
             <a
               key={project.id}
               id={`project-demo-${project.id}`}
@@ -144,9 +137,48 @@ export const FeaturedProjects: React.FC = () => {
         </div>
         {isLoading && <p className="py-8 text-center text-sm text-slate-400">Loading live demo projects…</p>}
         {!isLoading && projects.length === 0 && !error && (
-          <p className="py-8 text-center text-sm text-slate-400">No public repositories currently list a live demo.</p>
+          <p className="py-8 text-center text-sm text-slate-400">No repositories currently list a live demo.</p>
         )}
         {error && <p role="alert" className="py-4 text-center text-sm text-rose-400">Projects could not be refreshed: {error}</p>}
+        {pageCount > 1 && (
+          <nav aria-label="Project pages" className="mt-6 flex flex-wrap items-center justify-center gap-2">
+            <button
+              type="button"
+              onClick={() => setCurrentPage((page) => Math.max(1, page - 1))}
+              disabled={currentPage === 1}
+              className="rounded-lg border border-slate-700 px-3 py-2 text-sm text-slate-300 transition-colors hover:border-pink-500/50 disabled:cursor-not-allowed disabled:opacity-40"
+            >
+              Previous
+            </button>
+            {Array.from({ length: pageCount }, (_, index) => index + 1).map((page) => (
+              <button
+                key={page}
+                type="button"
+                onClick={() => setCurrentPage(page)}
+                aria-current={currentPage === page ? 'page' : undefined}
+                aria-label={`Page ${page}`}
+                className={`h-10 min-w-10 rounded-lg border px-3 text-sm transition-colors ${
+                  currentPage === page
+                    ? 'border-pink-500 bg-pink-500/15 text-pink-300'
+                    : 'border-slate-700 text-slate-300 hover:border-pink-500/50'
+                }`}
+              >
+                {page}
+              </button>
+            ))}
+            <button
+              type="button"
+              onClick={() => setCurrentPage((page) => Math.min(pageCount, page + 1))}
+              disabled={currentPage === pageCount}
+              className="rounded-lg border border-slate-700 px-3 py-2 text-sm text-slate-300 transition-colors hover:border-pink-500/50 disabled:cursor-not-allowed disabled:opacity-40"
+            >
+              Next
+            </button>
+            <span className="basis-full text-center text-xs text-slate-500">
+              Showing {(currentPage - 1) * PROJECTS_PER_PAGE + 1}–{Math.min(currentPage * PROJECTS_PER_PAGE, projects.length)} of {projects.length}
+            </span>
+          </nav>
+        )}
 
       </div>
     </section>

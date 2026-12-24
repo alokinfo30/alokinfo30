@@ -11,30 +11,44 @@ from urllib.request import Request, urlopen
 README = Path(__file__).resolve().parents[1] / "README.md"
 START_MARKER = "<!-- START: dynamic-project-demos -->"
 END_MARKER = "<!-- END: dynamic-project-demos -->"
-API_URL = "https://api.github.com/users/alokinfo30/repos?per_page=100"
+PUBLIC_API_URL = "https://api.github.com/users/alokinfo30/repos"
+AUTHENTICATED_API_URL = "https://api.github.com/user/repos"
 
 
 def fetch_repositories():
     repositories = []
     page = 1
+    token = os.environ.get("ENTERPRISE_PROJECTS_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    api_url = AUTHENTICATED_API_URL if token else PUBLIC_API_URL
 
     while True:
         headers = {
             "Accept": "application/vnd.github+json",
             "User-Agent": "alokinfo30-profile-project-list",
         }
-        token = os.environ.get("GITHUB_TOKEN")
         if token:
             headers["Authorization"] = f"Bearer {token}"
 
-        request = Request(f"{API_URL}&page={page}", headers=headers)
+        query = f"per_page=100&page={page}"
+        if token:
+            query += "&visibility=all&affiliation=owner"
+        else:
+            query += "&sort=updated"
+        request = Request(f"{api_url}?{query}", headers=headers)
         with urlopen(request, timeout=30) as response:
             batch = json.load(response)
         if not isinstance(batch, list):
             raise ValueError("GitHub repository API returned an unexpected response.")
 
+        page_count = len(batch)
+        if token:
+            batch = [
+                repository
+                for repository in batch
+                if repository.get("owner", {}).get("login", "").lower() == "alokinfo30"
+            ]
         repositories.extend(batch)
-        if len(batch) < 100:
+        if page_count < 100:
             return repositories
         page += 1
 
@@ -51,8 +65,6 @@ def has_live_demo(repository):
     return (
         parsed_homepage.scheme in {"https", "http"}
         and bool(parsed_homepage.netloc)
-        and not repository.get("fork", False)
-        and not repository.get("archived", False)
     )
 
 
@@ -63,7 +75,7 @@ def render_projects(repositories):
         reverse=True,
     )
     if not projects:
-        return "<p>No public projects with a live demo are currently listed.</p>"
+        return "<p>No projects with a live demo are currently listed.</p>"
 
     rows = []
     for project in projects:
@@ -87,7 +99,7 @@ def render_projects(repositories):
         "  <tbody>\n"
         + "\n".join(rows)
         + "\n  </tbody>\n</table>\n\n"
-        "<p><sub>Updated hourly from public GitHub repositories with a live demo URL.</sub></p>"
+        "<p><sub>Updated hourly from GitHub repositories with a live demo URL.</sub></p>"
     )
 
 

@@ -1,0 +1,4 @@
+node_modules/
+dist/
+public/projects.json
+scripts/__pycache__/
