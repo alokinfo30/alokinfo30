@@ -1,4 +1,4 @@
-name: Update live demo projects in profile README
+name: Update GitHub projects in profile README
 
 on:
   push:

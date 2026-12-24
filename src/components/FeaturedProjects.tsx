@@ -5,7 +5,8 @@ interface GitHubRepository {
   id: number;
   name: string;
   description: string | null;
-  homepage: string;
+  homepage: string | null;
+  html_url: string;
   language: string | null;
   topics: string[];
   stargazers_count: number;
@@ -71,26 +72,33 @@ export const FeaturedProjects: React.FC = () => {
             <div>
               <h2 className="text-2xl font-bold tracking-tight text-white">Featured Projects</h2>
               <p className="text-xs sm:text-sm text-slate-400">
-                Enterprise projects with live demos · refreshed hourly
+                Public and private GitHub projects · refreshed hourly
               </p>
             </div>
           </div>
 
-          <span className="text-xs font-mono text-slate-400">{projects.length} live demos</span>
+          <span className="text-xs font-mono text-slate-400">{projects.length} GitHub projects</span>
         </div>
 
         {/* Projects Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {visibleProjects.map((project) => (
-            <a
-              key={project.id}
-              id={`project-demo-${project.id}`}
-              href={project.homepage}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`Open ${project.name} live demo in a new tab`}
-              className="rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-6 flex flex-col justify-between hover:border-slate-700 transition-all group shadow-xl relative overflow-hidden"
-            >
+          {visibleProjects.map((project) => {
+            const projectUrl = project.homepage || project.html_url;
+            const linkLabel = project.homepage ? 'Live demo' : 'GitHub repository';
+            const fallbackDescription = project.homepage
+              ? 'Explore this live project demo.'
+              : 'View this project repository for implementation details.';
+
+            return (
+              <a
+                key={project.id}
+                id={`project-demo-${project.id}`}
+                href={projectUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Open ${project.name} ${linkLabel.toLowerCase()} in a new tab`}
+                className="rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-6 flex flex-col justify-between hover:border-slate-700 transition-all group shadow-xl relative overflow-hidden"
+              >
               <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-pink-500/5 to-purple-600/5 rounded-full blur-2xl pointer-events-none" />
 
               <div>
@@ -104,12 +112,12 @@ export const FeaturedProjects: React.FC = () => {
                     </h3>
                   </div>
                   <span className="inline-flex items-center gap-1 text-xs font-mono text-pink-400">
-                    Live demo <ExternalLink className="w-3.5 h-3.5" />
+                    {linkLabel} <ExternalLink className="w-3.5 h-3.5" />
                   </span>
                 </div>
 
                 <p className="text-sm text-slate-300 leading-relaxed mb-4">
-                  {project.description || 'Explore this live project demo.'}
+                  {project.description || fallbackDescription}
                 </p>
 
                 <div className="flex flex-wrap gap-1.5 mb-5">
@@ -129,15 +137,16 @@ export const FeaturedProjects: React.FC = () => {
                   {project.stargazers_count.toLocaleString()} GitHub stars
                 </span>
                 <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-300 group-hover:text-pink-400 transition-colors">
-                  Open demo <ArrowUpRight className="w-3.5 h-3.5" />
+                  {project.homepage ? 'Open demo' : 'View repository'} <ArrowUpRight className="w-3.5 h-3.5" />
                 </span>
               </div>
-            </a>
-          ))}
+              </a>
+            );
+          })}
         </div>
-        {isLoading && <p className="py-8 text-center text-sm text-slate-400">Loading live demo projects…</p>}
+        {isLoading && <p className="py-8 text-center text-sm text-slate-400">Loading GitHub projects…</p>}
         {!isLoading && projects.length === 0 && !error && (
-          <p className="py-8 text-center text-sm text-slate-400">No repositories currently list a live demo.</p>
+          <p className="py-8 text-center text-sm text-slate-400">No GitHub repositories are currently listed.</p>
         )}
         {error && <p role="alert" className="py-4 text-center text-sm text-rose-400">Projects could not be refreshed: {error}</p>}
         {pageCount > 1 && (
