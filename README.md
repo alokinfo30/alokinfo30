@@ -236,8 +236,6 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=alokinfo30&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=7" width="95%" alt="Live GitHub profile trophies for alokinfo30"/>
-
 </div>
 
 <br/>

@@ -51,7 +51,7 @@ const LANGUAGE_COLORS = [
 
 export const StatsShowcase: React.FC<StatsShowcaseProps> = ({ darkMode }) => {
   const [showSnakeGame, setShowSnakeGame] = useState(false);
-  const [trophyImageFailed, setTrophyImageFailed] = useState(false);
+  const [trophyImageLoaded, setTrophyImageLoaded] = useState(false);
   const [stats, setStats] = useState<GitHubStats | null>(null);
   const [statsError, setStatsError] = useState<string | null>(null);
   const [isLoadingStats, setIsLoadingStats] = useState(true);
@@ -214,34 +214,37 @@ export const StatsShowcase: React.FC<StatsShowcaseProps> = ({ darkMode }) => {
           <span>Refreshes every 5 minutes · data from GitHub public API</span>
         </div>
 
-        {/* Trophies Row */}
-        <div className="rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-5 mb-8 shadow-xl">
-          <div className="flex items-center justify-between mb-4 pb-3 border-b border-slate-800/80">
-            <div className="flex items-center gap-2">
-              <Trophy className="w-4 h-4 text-yellow-400" />
-              <h3 className="text-sm font-bold text-slate-200 uppercase tracking-wider">
-                GitHub Awards & Trophies
-              </h3>
-            </div>
-            <span className="text-[11px] font-mono text-yellow-400">Live · @alokinfo30</span>
-          </div>
+        <img
+          src="https://github-profile-trophy.vercel.app/?username=alokinfo30&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=7"
+          alt=""
+          aria-hidden="true"
+          className="hidden"
+          onLoad={() => setTrophyImageLoaded(true)}
+        />
 
-          <div className="flex items-center justify-center py-3 overflow-x-auto">
-            {trophyImageFailed ? (
-              <p role="alert" className="py-8 text-center text-sm text-rose-400">
-                Live GitHub trophies could not be loaded.
-              </p>
-            ) : (
+        {trophyImageLoaded && (
+          /* Trophies Row */
+          <div className="rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-5 mb-8 shadow-xl">
+            <div className="flex items-center justify-between mb-4 pb-3 border-b border-slate-800/80">
+              <div className="flex items-center gap-2">
+                <Trophy className="w-4 h-4 text-yellow-400" />
+                <h3 className="text-sm font-bold text-slate-200 uppercase tracking-wider">
+                  GitHub Awards & Trophies
+                </h3>
+              </div>
+              <span className="text-[11px] font-mono text-yellow-400">Live · @alokinfo30</span>
+            </div>
+
+            <div className="flex items-center justify-center py-3 overflow-x-auto">
               <img
                 src="https://github-profile-trophy.vercel.app/?username=alokinfo30&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=7"
                 alt="Live GitHub profile trophies for alokinfo30"
                 className="w-full max-w-[900px] h-auto object-contain rounded-xl min-w-[500px]"
                 loading="lazy"
-                onError={() => setTrophyImageFailed(true)}
               />
-            )}
+            </div>
           </div>
-        </div>
+        )}
 
         {/* Contribution Activity Graph */}
         <div className="rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-5 mb-8 shadow-xl">
