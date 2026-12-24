@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { 
   BarChart3, 
   Trophy, 
@@ -18,8 +18,97 @@ interface StatsShowcaseProps {
   darkMode: boolean;
 }
 
+interface GitHubProfile {
+  public_repos: number;
+  followers: number;
+}
+
+interface GitHubRepository {
+  stargazers_count: number;
+  forks_count: number;
+  language: string | null;
+}
+
+interface GitHubStats {
+  publicRepos: number;
+  followers: number;
+  stars: number;
+  forks: number;
+  languages: { name: string; repositories: number }[];
+  updatedAt: Date;
+}
+
+const LANGUAGE_COLORS = [
+  '#3178c6',
+  '#f1e05a',
+  '#3572a5',
+  '#e34c26',
+  '#563d7c',
+  '#00ADD8',
+  '#4F5D95',
+  '#dea584',
+];
+
 export const StatsShowcase: React.FC<StatsShowcaseProps> = ({ darkMode }) => {
   const [showSnakeGame, setShowSnakeGame] = useState(false);
+  const [stats, setStats] = useState<GitHubStats | null>(null);
+  const [statsError, setStatsError] = useState<string | null>(null);
+  const [isLoadingStats, setIsLoadingStats] = useState(true);
+
+  useEffect(() => {
+    const controller = new AbortController();
+
+    const loadStats = async () => {
+      try {
+        const [profileResponse, repositoriesResponse] = await Promise.all([
+          fetch('https://api.github.com/users/alokinfo30', { signal: controller.signal }),
+          fetch('https://api.github.com/users/alokinfo30/repos?per_page=100&sort=updated', { signal: controller.signal }),
+        ]);
+
+        if (!profileResponse.ok) throw new Error(`Profile request failed (${profileResponse.status})`);
+        if (!repositoriesResponse.ok) throw new Error(`Repository request failed (${repositoriesResponse.status})`);
+
+        const [profile, repositories]: [GitHubProfile, GitHubRepository[]] = await Promise.all([
+          profileResponse.json(),
+          repositoriesResponse.json(),
+        ]);
+        const languageCounts = new Map<string, number>();
+        repositories.forEach(({ language }) => {
+          if (language) languageCounts.set(language, (languageCounts.get(language) || 0) + 1);
+        });
+
+        setStats({
+          publicRepos: profile.public_repos,
+          followers: profile.followers,
+          stars: repositories.reduce((total, repo) => total + repo.stargazers_count, 0),
+          forks: repositories.reduce((total, repo) => total + repo.forks_count, 0),
+          languages: [...languageCounts.entries()]
+            .map(([name, repositories]) => ({ name, repositories }))
+            .sort((a, b) => b.repositories - a.repositories),
+          updatedAt: new Date(),
+        });
+        setStatsError(null);
+      } catch (error) {
+        if (error instanceof Error && error.name === 'AbortError') return;
+        setStatsError(error instanceof Error ? error.message : 'Unable to load GitHub statistics.');
+      } finally {
+        if (!controller.signal.aborted) setIsLoadingStats(false);
+      }
+    };
+
+    void loadStats();
+    const refreshInterval = window.setInterval(() => void loadStats(), 5 * 60 * 1000);
+
+    return () => {
+      controller.abort();
+      window.clearInterval(refreshInterval);
+    };
+  }, []);
+
+  const statsNumber = (value: number | undefined) => (
+    isLoadingStats && !stats ? '…' : value?.toLocaleString() ?? '—'
+  );
+  const languageRepositoryCount = stats?.languages.reduce((sum, language) => sum + language.repositories, 0) ?? 0;
 
   return (
     <section id="stats" className="py-12 border-t border-slate-800/60">
@@ -57,15 +146,21 @@ export const StatsShowcase: React.FC<StatsShowcaseProps> = ({ darkMode }) => {
                   Overall Statistics
                 </h3>
               </div>
-              <span className="text-[11px] font-mono text-emerald-400">Verified @alokinfo30</span>
+              <span className="text-[11px] font-mono text-emerald-400">Live · @alokinfo30</span>
             </div>
 
-            <div className="flex items-center justify-center py-2">
-              <img
-                src="/assets/images/stats.png?v=1"
-                alt="GitHub statistics"
-                className="w-full max-w-[480px] h-auto object-contain rounded-xl"
-              />
+            <div className="grid grid-cols-2 gap-3 py-2">
+              {[
+                { label: 'Public repositories', value: statsNumber(stats?.publicRepos) },
+                { label: 'Total stars', value: statsNumber(stats?.stars) },
+                { label: 'Followers', value: statsNumber(stats?.followers) },
+                { label: 'Repository forks', value: statsNumber(stats?.forks) },
+              ].map(({ label, value }) => (
+                <div key={label} className="rounded-xl border border-slate-800 bg-[#090d13] p-4">
+                  <div className="text-2xl font-bold text-white">{value}</div>
+                  <div className="mt-1 text-xs text-slate-400">{label}</div>
+                </div>
+              ))}
             </div>
           </div>
 
@@ -78,18 +173,44 @@ export const StatsShowcase: React.FC<StatsShowcaseProps> = ({ darkMode }) => {
                   Most Used Languages
                 </h3>
               </div>
-              <span className="text-[11px] font-mono text-purple-400">Polyglot Depth</span>
+              <span className="text-[11px] font-mono text-purple-400">Live · primary language per repo</span>
             </div>
 
-            <div className="flex items-center justify-center py-2">
-              <img
-                src="/assets/images/langs.png?v=1"
-                alt="Most used programming languages"
-                className="w-full max-w-[480px] h-auto object-contain rounded-xl"
-              />
+            <div className="space-y-3 py-2">
+              {stats?.languages.slice(0, 6).map(({ name, repositories }, index) => {
+                const percentage = languageRepositoryCount ? (repositories / languageRepositoryCount) * 100 : 0;
+
+                return (
+                  <div key={name}>
+                    <div className="mb-1 flex items-center justify-between text-xs">
+                      <span className="text-slate-200">{name}</span>
+                      <span className="font-mono text-slate-400">{repositories} repos · {percentage.toFixed(0)}%</span>
+                    </div>
+                    <div className="h-2 overflow-hidden rounded-full bg-slate-800">
+                      <div
+                        className="h-full rounded-full"
+                        style={{ width: `${percentage}%`, backgroundColor: LANGUAGE_COLORS[index % LANGUAGE_COLORS.length] }}
+                      />
+                    </div>
+                  </div>
+                );
+              })}
+              {isLoadingStats && !stats && <p className="py-8 text-center text-sm text-slate-400">Loading live language data…</p>}
+              {!isLoadingStats && stats && stats.languages.length === 0 && (
+                <p className="py-8 text-center text-sm text-slate-400">No language data is available yet.</p>
+              )}
             </div>
           </div>
 
+        </div>
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+          {statsError && (
+            <span role="alert" className="text-rose-400">
+              GitHub data could not be refreshed: {statsError}
+            </span>
+          )}
+          {stats && <span>Updated {stats.updatedAt.toLocaleTimeString()}</span>}
+          <span>Refreshes every 5 minutes · data from GitHub public API</span>
         </div>
 
         {/* Trophies Row */}

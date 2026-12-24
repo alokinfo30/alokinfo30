@@ -212,10 +212,10 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
 <table border="0" width="100%">
   <tr>
     <td width="50%" align="center">
-      <img src="./assets/images/stats.png?v=9" width="100%"/>
+      <img src="https://github-readme-stats.vercel.app/api?username=alokinfo30&show_icons=true&theme=tokyonight&hide_border=true" width="100%" alt="Live GitHub profile statistics"/>
     </td>
     <td width="50%" align="center">
-      <img src="./assets/images/langs.png?v=9" width="100%"/>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alokinfo30&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Live most-used GitHub languages"/>
     </td>
   </tr>
 </table>
