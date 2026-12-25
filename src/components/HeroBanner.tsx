@@ -60,16 +60,16 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ darkMode, onOpenContact 
         </div>
 
         {/* Lanyard Developer Badge & Profile Headline Section */}
-        <div className="mt-8 flex flex-col lg:flex-row items-stretch gap-8 justify-between">
+        <div className="mt-8 grid grid-cols-1 lg:grid-cols-[320px_minmax(0,1fr)] items-stretch gap-8">
           
           {/* Lanyard ID Badge graphic with interactive card styling */}
-          <div className="relative flex-shrink-0 group self-stretch">
+          <div className="relative group self-stretch w-full lg:w-[320px] mx-auto lg:mx-0">
             <div className="absolute -inset-1 rounded-2xl bg-gradient-to-r from-pink-500 to-purple-600 opacity-30 group-hover:opacity-60 blur-md transition duration-300" />
             <div className="relative h-full flex flex-col rounded-2xl overflow-hidden border border-slate-800 bg-[#0d1117] p-2 shadow-xl">
               <img
                 src={lanyard}
                 alt="Alok Srivastava Developer ID Badge"
-                className="w-72 sm:w-80 flex-1 min-h-0 object-contain rounded-xl transform group-hover:rotate-1 transition-transform duration-300"
+                className="w-full flex-1 min-h-0 object-contain rounded-xl transform group-hover:rotate-1 transition-transform duration-300"
               />
               <div className="mt-2 px-3 py-1.5 flex items-center justify-between text-xs text-slate-400 border-t border-slate-800">
                 <span className="flex items-center gap-1">
