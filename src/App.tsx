@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Header } from './components/Header';
 import { HeroBanner } from './components/HeroBanner';
-import { AboutSection } from './components/AboutSection';
 import { TechStackGrid } from './components/TechStackGrid';
 import { FeaturedProjects } from './components/FeaturedProjects';
 import { StatsShowcase } from './components/StatsShowcase';
@@ -53,8 +52,6 @@ export function App() {
           darkMode={darkMode}
           onOpenContact={() => setIsContactOpen(true)}
         />
-
-        <AboutSection />
 
         <TechStackGrid />
 
