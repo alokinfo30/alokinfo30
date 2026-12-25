@@ -51,7 +51,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenModal }) =
         </p>
 
         {/* Action Connect Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
           
           {/* Email Box */}
           <div className="p-5 rounded-2xl border border-slate-800 bg-[#0d1117]/90 flex flex-col items-center justify-between shadow-xl">
@@ -118,6 +118,26 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenModal }) =
             >
               <Globe className="w-3.5 h-3.5" />
               <span>Connect on LinkedIn</span>
+            </a>
+          </div>
+
+          {/* Quotation Box */}
+          <div className="p-5 rounded-2xl border border-slate-800 bg-[#0d1117]/90 flex flex-col items-center justify-between shadow-xl">
+            <div className="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-3">
+              <MessageSquare className="w-6 h-6" />
+            </div>
+            <h3 className="font-bold text-white text-base mb-1">Download Quotation</h3>
+            <p className="text-xs text-slate-400 mb-4">View quotation PDF</p>
+
+            <a
+              id="contact-quotation-download-btn"
+              href={`${import.meta.env.BASE_URL}data/quotations.pdf`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full py-2 px-3 bg-emerald-700 hover:bg-emerald-600 text-white rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors"
+            >
+              <ArrowRight className="w-3.5 h-3.5" />
+              <span>Download Quotation</span>
             </a>
           </div>
 

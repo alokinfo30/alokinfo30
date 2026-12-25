@@ -128,6 +128,19 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ darkMode, onOpenContact 
                 />
               </a>
 
+              <button
+                id="hero-email-badge-btn"
+                onClick={handleCopyEmail}
+                className="hover:scale-105 transition-transform cursor-pointer focus:outline-none"
+                title="Click to copy email address"
+              >
+                <img
+                  src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
+                  alt="Email Contact"
+                  className="h-7 sm:h-8"
+                />
+              </button>
+
               <a
                 id="hero-quotation-badge"
                 href={`${import.meta.env.BASE_URL}data/quotations.pdf`}
@@ -142,19 +155,6 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ darkMode, onOpenContact 
                   className="h-7 sm:h-8"
                 />
               </a>
-
-              <button
-                id="hero-email-badge-btn"
-                onClick={handleCopyEmail}
-                className="hover:scale-105 transition-transform cursor-pointer focus:outline-none"
-                title="Click to copy email address"
-              >
-                <img
-                  src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
-                  alt="Email Contact"
-                  className="h-7 sm:h-8"
-                />
-              </button>
             </div>
 
             {/* Profile Views & Email Copy status */}
