@@ -20,7 +20,11 @@
       />
     </td>
     <td width="67%" valign="top">
-<h2><img src="https://img.shields.io/badge/About%20Me-Alok%20Srivastava-ff2d8d?style=for-the-badge&logo=google-gemini&logoColor=white"/></h2>
+<h2>
+<img src="https://img.shields.io/badge/About%20Me-Alok%20Srivastava-ff2d8d?style=for-the-badge&logo=google-gemini&logoColor=white"/>
+&nbsp;
+<a href="./public/data/quotations.pdf" title="Download Quotation" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Download-Quotation-16A34A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/></a>
+</h2>
 <p>
 I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI Lead</b> specializing in building scalable software systems, high-throughput microservices, and autonomous multi-agent workflows.
 </p>
@@ -46,10 +50,6 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
 </table>
 
 <br/>
-
-<p align="center">
-  <a href="./public/data/quotations.pdf" title="Download Quotation" target="_blank" rel="noopener noreferrer"><b>Download Quotation</b></a>
-</p>
 
 <br/>
 
@@ -460,6 +460,10 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
 &nbsp;
 <a href="https://www.linkedin.com/in/alok-srivastava-77b9b460/">
   <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+&nbsp;
+<a href="./public/data/quotations.pdf" title="Download Quotation" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/DOWNLOAD-QUOTATION-16A34A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
 </a>
 &nbsp;
 <a href="https://github.com/alokinfo30">

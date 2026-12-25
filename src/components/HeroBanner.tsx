@@ -128,6 +128,21 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ darkMode, onOpenContact 
                 />
               </a>
 
+              <a
+                id="hero-quotation-badge"
+                href={`${import.meta.env.BASE_URL}data/quotations.pdf`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:scale-105 transition-transform"
+                title="Download Quotation"
+              >
+                <img
+                  src="https://img.shields.io/badge/Download-Quotation-16A34A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"
+                  alt="Download Quotation"
+                  className="h-7 sm:h-8"
+                />
+              </a>
+
               <button
                 id="hero-email-badge-btn"
                 onClick={handleCopyEmail}
