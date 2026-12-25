@@ -47,6 +47,12 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
 
 <br/>
 
+<p align="center">
+  <a href="./public/data/quotations.pdf" title="Download Quotation" target="_blank" rel="noopener noreferrer"><b>Download Quotation</b></a>
+</p>
+
+<br/>
+
 ---
 
 ## Tech Stack
