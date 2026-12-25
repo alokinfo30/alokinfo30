@@ -60,7 +60,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ darkMode, onOpenContact 
         </div>
 
         {/* Lanyard Developer Badge & Profile Headline Section */}
-        <div className="mt-8 flex flex-col lg:flex-row items-center gap-8 justify-between">
+        <div className="mt-8 flex flex-col lg:flex-row items-start gap-8 justify-between">
           
           {/* Lanyard ID Badge graphic with interactive card styling */}
           <div className="relative flex-shrink-0 group">
@@ -171,31 +171,30 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ darkMode, onOpenContact 
               </button>
             </div>
 
-          </div>
+            {/* About Me */}
+            <div id="about" className="mt-8 text-left">
+              <div className="mb-5 border-t border-slate-800/80 pt-5">
+                <h2 className="text-2xl font-bold tracking-tight text-white">About Me</h2>
+                <p className="mt-1 text-xs sm:text-sm text-slate-400">Engineering leadership & architectural philosophy</p>
+              </div>
 
-        </div>
+              <div className="rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-5 sm:p-6 backdrop-blur-sm shadow-xl relative overflow-hidden">
+                <div className="absolute top-0 right-0 w-64 h-64 bg-pink-500/5 rounded-full blur-3xl pointer-events-none" />
 
-        {/* About Me */}
-        <div id="about" className="mt-10 max-w-5xl mx-auto">
-          <div className="mb-6 border-t border-slate-800/80 pt-5 text-left">
-            <h2 className="text-2xl font-bold tracking-tight text-white">About Me</h2>
-            <p className="mt-1 text-xs sm:text-sm text-slate-400">Engineering leadership & architectural philosophy</p>
-          </div>
+                <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal mb-5">
+                  I'm <strong className="text-white font-semibold">Alok Srivastava</strong>, a <strong className="text-pink-400 font-semibold">Senior Systems Architect & AI Lead</strong> focused on building scalable software systems, modern full-stack applications, and AI-powered engineering workflows.
+                </p>
 
-          <div className="rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-6 sm:p-8 backdrop-blur-sm shadow-xl relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-64 h-64 bg-pink-500/5 rounded-full blur-3xl pointer-events-none" />
+                <blockquote className="border-l-4 border-pink-500 pl-4 py-2 my-4 bg-pink-500/5 rounded-r-lg text-slate-300 font-medium italic text-sm sm:text-base">
+                  "Full-Stack Lead | Building Agentic AI Workflows, Node.js Backends & Distributed Systems"
+                </blockquote>
 
-            <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal mb-6">
-              I'm <strong className="text-white font-semibold">Alok Srivastava</strong>, a <strong className="text-pink-400 font-semibold">Senior Systems Architect & AI Lead</strong> focused on building scalable software systems, modern full-stack applications, and AI-powered engineering workflows.
-            </p>
+                <p className="text-sm sm:text-base text-slate-400 mt-4 leading-relaxed">
+                  With deep expertise across full-stack engineering, generative AI orchestration, and cloud infrastructure, I design systems that handle massive scale while maintaining architectural clarity, developer velocity, and rigorous security posture.
+                </p>
+              </div>
+            </div>
 
-            <blockquote className="border-l-4 border-pink-500 pl-4 py-2 my-4 bg-pink-500/5 rounded-r-lg text-slate-300 font-medium italic text-sm sm:text-base">
-              "Full-Stack Lead | Building Agentic AI Workflows, Node.js Backends & Distributed Systems"
-            </blockquote>
-
-            <p className="text-sm sm:text-base text-slate-400 mt-4 leading-relaxed">
-              With deep expertise across full-stack engineering, generative AI orchestration, and cloud infrastructure, I design systems that handle massive scale while maintaining architectural clarity, developer velocity, and rigorous security posture.
-            </p>
           </div>
         </div>
 
