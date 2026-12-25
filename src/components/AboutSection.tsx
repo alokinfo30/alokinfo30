@@ -28,31 +28,8 @@ const iconMap: Record<string, React.ReactNode> = {
 
 export const AboutSection: React.FC = () => {
   return (
-    <section id="about" className="pb-12">
+    <section className="pb-12">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
-
-        {/* Section Heading */}
-        <div className="mb-6 border-t border-slate-800/80 pt-5 text-left">
-          <h2 className="text-2xl font-bold tracking-tight text-white">About Me</h2>
-          <p className="mt-1 text-xs sm:text-sm text-slate-400">Engineering leadership & architectural philosophy</p>
-        </div>
-
-        {/* Narrative Box */}
-        <div className="rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-6 sm:p-8 mb-8 backdrop-blur-sm shadow-xl relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-64 h-64 bg-pink-500/5 rounded-full blur-3xl pointer-events-none" />
-          
-          <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal mb-6">
-            I'm <strong className="text-white font-semibold">Alok Srivastava</strong>, a <strong className="text-pink-400 font-semibold">Senior Systems Architect & AI Lead</strong> focused on building scalable software systems, modern full-stack applications, and AI-powered engineering workflows.
-          </p>
-
-          <blockquote className="border-l-4 border-pink-500 pl-4 py-2 my-4 bg-pink-500/5 rounded-r-lg text-slate-300 font-medium italic text-sm sm:text-base">
-            "Full-Stack Lead | Building Agentic AI Workflows, Node.js Backends & Distributed Systems"
-          </blockquote>
-
-          <p className="text-sm sm:text-base text-slate-400 mt-4 leading-relaxed">
-            With deep expertise across full-stack engineering, generative AI orchestration, and cloud infrastructure, I design systems that handle massive scale while maintaining architectural clarity, developer velocity, and rigorous security posture.
-          </p>
-        </div>
 
         {/* Focus Areas Grid */}
         <div>
