@@ -28,8 +28,14 @@ const iconMap: Record<string, React.ReactNode> = {
 
 export const AboutSection: React.FC = () => {
   return (
-    <section className="pb-12">
+    <section id="about" className="pb-12">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
+
+        {/* Section Heading */}
+        <div className="mb-6 border-t border-slate-800/80 pt-5 text-left">
+          <h2 className="text-2xl font-bold tracking-tight text-white">About Me</h2>
+          <p className="mt-1 text-xs sm:text-sm text-slate-400">Engineering leadership & architectural philosophy</p>
+        </div>
 
         {/* Narrative Box */}
         <div className="rounded-2xl border border-slate-800 bg-[#0d1117]/90 p-6 sm:p-8 mb-8 backdrop-blur-sm shadow-xl relative overflow-hidden">

@@ -60,7 +60,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ darkMode, onOpenContact 
         </div>
 
         {/* Lanyard Developer Badge & Profile Headline Section */}
-        <div id="about" className="mt-8 flex flex-col lg:flex-row items-center gap-8 justify-between">
+        <div className="mt-8 flex flex-col lg:flex-row items-center gap-8 justify-between">
           
           {/* Lanyard ID Badge graphic with interactive card styling */}
           <div className="relative flex-shrink-0 group">
@@ -169,11 +169,6 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ darkMode, onOpenContact 
                   </>
                 )}
               </button>
-            </div>
-
-            <div className="mt-8 pt-5 border-t border-slate-800/80 text-left">
-              <h2 className="text-2xl font-bold tracking-tight text-white">About Me</h2>
-              <p className="mt-1 text-xs sm:text-sm text-slate-400">Engineering leadership & architectural philosophy</p>
             </div>
 
           </div>
