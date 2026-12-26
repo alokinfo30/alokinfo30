@@ -242,7 +242,7 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
     </tr>
     <tr>
       <td><a href="https://christmas-wishes-card.netlify.app" target="_blank" rel="noopener noreferrer"><b>Noel-Atelier-Interactive-Christmas-Greeting-Cards</b></a><br/><sub>Live demo · Public · Enterprise list</sub></td>
-      <td>HTML, TypeScript, CSS</td>
+      <td>HTML, TypeScript, CSS, JavaScript</td>
       <td>Craft, animate, and share bespoke luxury Christmas greeting cards with live calligraphy, falling snow, twinkling lights, and festive chimes.</td>
     </tr>
     <tr>
