@@ -126,6 +126,11 @@ I'm <b>Alok Srivastava</b>, a <b>Senior Systems Architect</b> & <b>Full-Stack AI
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://github.com/alokinfo30/ai-payment-fraud-detection" target="_blank" rel="noopener noreferrer"><b>ai-payment-fraud-detection</b></a><br/><sub>GitHub repository · Public · Enterprise list</sub></td>
+      <td>Python</td>
+      <td>View the project repository for implementation details.</td>
+    </tr>
+    <tr>
       <td><a href="https://neuro-city-a5uy.onrender.com" target="_blank" rel="noopener noreferrer"><b>neuro-city-ai</b></a><br/><sub>Live demo · Private · Enterprise list</sub></td>
       <td>HTML, TypeScript, CSS</td>
       <td>Explore this live demo.</td>
